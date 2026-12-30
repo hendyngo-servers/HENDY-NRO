@@ -1,6 +1,0 @@
-{
-  "name": "HENDY-NRO Server Source Workbench",
-  "description": "Complete Java online game server source code generator, file explorer, SQL schema browser, and binary protocol simulator matching the HENDY-NRO architecture.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
