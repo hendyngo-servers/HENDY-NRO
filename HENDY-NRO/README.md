@@ -10,7 +10,7 @@ This repository contains the HENDY-NRO Java game-server source, the Girlkun game
 - `Hendy.sql`: schema and seed-data snapshot for the `hendy` database.
 - `sql/compat/`: optional SQL compatibility routines referenced by the Java source.
 - `lib/`: external JARs required by the original NetBeans project; see [lib/DEPENDENCIES.md](lib/DEPENDENCIES.md).
-- `legacy/`: legacy binary artifacts are deliberately excluded from this clean-history preview until their embedded constants and provenance are cleared.
+- `legacy/Arriety_HENDY.jar`: inspected compiled Java server JAR; it references, but does not contain, the seven external dependencies listed in `lib/DEPENDENCIES.md`.
 - `build.xml`, `nbproject/`: Apache Ant / NetBeans project configuration.
 - `run.bat`, `run.ps1`: Windows launch scripts.
 
@@ -49,22 +49,6 @@ ant clean jar
 ### Inspection of the retained compiled JAR
 
 The tracked `legacy/Arriety_HENDY.jar` is 3,172,607 bytes with 553 archive entries and 473 class files. The class files use major version 61 (Java 17 bytecode), while the manifest records BellSoft JDK `21.0.13.1+5-LTS` as the creator. The manifest explicitly lists all seven external JARs in `Class-Path`; none is embedded in this archive. This binary is useful as a reference artifact, not a replacement for the missing libraries or the Java source.
-
-## Original source recovery inventory (2026-12-30)
-
-A user-provided shared Drive backup has now been inventoried at the directory-name level. It contains an expanded `HENDY-SOURCE-GAME` NetBeans/Ant project with `src/`, `data/`, `lib/`, `dist/`, `nbproject/`, `database/`, and installer/build scripts. Its accompanying SHA-256 text file declares this source archive digest:
-
-```text
-ee56aa85ec8575178a147506bc44fc9a387e48f46aa74468bb927e274a26efa6  HENDY-SOURCE-GAME-NETBEANS-FIXED.zip
-```
-
-The shared backup also lists four `HENDY-GAME-DATA-PART-*-OF-4.zip` volumes, a separate `icon.rar` (435.4 MB), and a separate `XUNGLORD_HOIUC_SHE_BY_GWEN.rar` (642.4 MB). Its runtime-data instructions state that all four data volumes must be installed before player connections are accepted. Directory listings show the expected raw-data tree names, including map tilesets/tile maps and x1–x4 effect, effdata, mob, mobtemplate, res, img_by_name, item-background, and image-version folders.
-
-**Recovery is not yet complete:** the archives have not been downloaded into this workspace, their archive members and checksums have not been verified here, and no files have been imported into this repository. The separate `XUNGLORD...` archive has not been verified as a Unity/C# source project. The GitHub repository still has only the small 725-file x1 icon subset; the full icon pack has not been extracted or validated.
-
-The shared source backup lists six of the seven JAR names declared by the NetBeans project: `GirlkunNetwork.jar`, `girlkundb-1.0.0.jar`, `apache-commons-lang.jar`, `json_simple-1.1.jar`, `okhttp-3.0.0.jar`, and `okio-1.6.0.jar`. It does not list `lombok.jar`. These are metadata-level sightings only; exact bytes, checksums, versions, licenses, and binary compatibility still require validation before copying them into `lib/`.
-
-Do not copy the Drive backup wholesale: it also lists real `girlkundb.properties` and NetBeans `private.properties` files, and its database import notes describe original SQL snapshots containing account-related rows and IP addresses. Keep real credentials and database snapshots outside public source control. The unrelated `webmx-7` tree contains a legacy PHP website plus logs and uploads; it is not part of the Java game-server source release.
 
 ## Related repository audit (2026-12-30)
 

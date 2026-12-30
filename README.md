@@ -29,8 +29,3 @@ The repository is not safe to advertise as a clean public-source release until i
 This is **not yet a verified complete public release**. The original Girlkun network/database JAR dependencies are absent from `HENDY-NRO/lib/`; the full original icon pack and zoom levels beyond x1 are not confirmed; the original `data/girlkun/map/tile_set_info` and binary map/image resources are missing; and no Unity/C# client project is present. The legacy Java authentication flow still compares passwords directly and needs a coordinated account/database migration before public operation.
 
 Do not import the SQL snapshot into a production database without a verified backup and a schema/data review. See the nested README for the full limitations and safety notes.
-
-
-## Security and source recovery
-
-See [the clean-history review notes](SECURITY-HISTORY-CLEANUP.md) for the current history-remediation status and the inventory of authentic source/data backups found on 2026-12-30. The branch is a review snapshot only; `main` has not been force-updated.
