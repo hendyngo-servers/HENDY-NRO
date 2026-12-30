@@ -44,19 +44,19 @@ ant clean jar
 .\run.ps1
 ```
 
-`ant test` runs repository-integrity checks for the icon pack, PNG signatures, SQL header, and JDK target metadata. It does not replace a full compile or gameplay/protocol test. `ant clean jar` requires all JAR dependencies listed above.
+`ant test` checks the numeric x1 icon range, PNG signatures, SQL public-release policy, Java target metadata and runtime configuration. It does not compile the complete server or test game networking. `ant clean jar` requires all JAR dependencies listed above.
 
 ## Icon/resource coverage
 
 The PNGs in `public/assets/aistudio/` are copied by numeric ID into `data/girlkun/icon/x1/` as `<id>.png`. The synchronized set contains IDs 0–724 (725 files). The 290 existing files (IDs 0–289) were byte-identical to the corresponding public assets; the remaining 435 files (IDs 290–724) have now been added.
 
-This is **not yet proof that the full original client icon pack is present**. The existing icon manifest includes references above ID 724, and the original full-size icon archive / additional zoom levels are not present here. Do not distribute this as a complete client asset pack until those missing original resources are recovered and checked.
+This is **not yet proof that the full original client icon pack is present**. The x2, x3 and x4 icon directories and additional original icon IDs have not been recovered or verified. Do not distribute this as a complete client asset pack until those missing original resources are recovered and checked.
 
 ## Database setup and safety
 
 The SQL snapshot creates 51 tables and contains seed inserts. It has no `DROP TABLE` statements, but it is a schema/data snapshot, not a repeatable migration or a safe production merge. Test it against a new development database first. Back up the existing HENDY database and verify the backup before any production import. The dump targets a database named `hendy`.
 
-The source contains legacy authentication logic that compares the supplied account password directly in the database login query. Registration, game login, and any website/admin login must be migrated together to a modern password-hash format before the service is exposed publicly. This repository update does not change account credentials or production data.
+The source contains legacy authentication logic that compares the supplied account password directly in the database login query. Registration, game login and website/admin authentication must be migrated together to a modern password-hash format before exposing a public server. No production password or account migration has been performed.
 
 The leaderboard source also calls the SQL function `SPLIT_STR`; it is not defined in `Hendy.sql`. See [sql/README.md](sql/README.md) and the optional compatibility routine before using those leaderboard queries.
 

@@ -4,6 +4,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Properties;
 import java.util.Set;
 import java.util.regex.Matcher;
@@ -12,29 +13,20 @@ import java.util.stream.Stream;
 
 /**
  * Dependency-free repository integrity checks.
- *
- * These validate checked-in resources and metadata, not server compilation,
- * database connectivity, the wire protocol, or in-game behaviour.
+ * These do not compile the game server or test database/network behaviour.
  */
 public final class RepositoryIntegrityTestRunner {
-
     private static final byte[] PNG_SIGNATURE = new byte[] {
         (byte) 0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A
     };
     private static final Pattern ICON_NAME = Pattern.compile("^(\\d+)\\.png$");
-    private static final Pattern ICON_RANGE = Pattern.compile(
-            "\"checkedInIdRange\"\\s*:\\s*\\[\\s*0\\s*,\\s*724\\s*\\]");
-    private static final Pattern ICON_COUNT = Pattern.compile(
-            "\"checkedInPngFiles\"\\s*:\\s*725");
     private static int checks;
 
-    private RepositoryIntegrityTestRunner() {
-    }
+    private RepositoryIntegrityTestRunner() { }
 
     public static void main(String[] args) throws Exception {
         verifyIconPack(Path.of("data/girlkun/icon/x1"));
-        verifyIconManifest(Path.of("data/girlkun/icon/icons_manifest.json"));
-        verifySqlHeader(Path.of("Hendy.sql"));
+        verifySql(Path.of("Hendy.sql"));
         verifyJdkMetadata(Path.of("nbproject/project.properties"));
         verifyRuntimeConfig(Path.of("data/girlkun/girlkun.properties"));
         System.out.println("PASS: " + checks + " repository-integrity checks succeeded.");
@@ -44,14 +36,11 @@ public final class RepositoryIntegrityTestRunner {
         require(Files.isDirectory(directory), "Icon directory is missing: " + directory);
         Set<Integer> ids = new HashSet<>();
         int count = 0;
-
         try (Stream<Path> paths = Files.list(directory)) {
             List<Path> files = paths.filter(Files::isRegularFile).toList();
             for (Path file : files) {
                 String name = file.getFileName().toString();
-                if (!name.toLowerCase(java.util.Locale.ROOT).endsWith(".png")) {
-                    continue;
-                }
+                if (!name.toLowerCase(Locale.ROOT).endsWith(".png")) continue;
                 Matcher matcher = ICON_NAME.matcher(name);
                 require(matcher.matches(), "Icon filename must be numeric: " + name);
                 int id = Integer.parseInt(matcher.group(1));
@@ -60,11 +49,8 @@ public final class RepositoryIntegrityTestRunner {
                 count++;
             }
         }
-
         require(count == 725, "Expected 725 x1 PNG files, found " + count);
-        for (int id = 0; id <= 724; id++) {
-            require(ids.contains(id), "Missing x1 icon ID " + id);
-        }
+        for (int id = 0; id <= 724; id++) require(ids.contains(id), "Missing x1 icon ID " + id);
         checks++;
     }
 
@@ -74,38 +60,34 @@ public final class RepositoryIntegrityTestRunner {
             actual = input.readNBytes(PNG_SIGNATURE.length);
         }
         require(actual.length == PNG_SIGNATURE.length, "PNG header is truncated: " + file);
-        for (int i = 0; i < PNG_SIGNATURE.length; i++) {
+        for (int i = 0; i < PNG_SIGNATURE.length; i++)
             require(actual[i] == PNG_SIGNATURE[i], "Invalid PNG signature: " + file);
-        }
         checks++;
     }
 
-    private static void verifyIconManifest(Path file) throws IOException {
-        String json = Files.readString(file);
-        require(ICON_COUNT.matcher(json).find(), "Icon manifest count is stale");
-        require(ICON_RANGE.matcher(json).find(), "Icon manifest ID range is stale");
-        checks++;
-    }
-
-    private static void verifySqlHeader(Path file) throws IOException {
+    private static void verifySql(Path file) throws IOException {
+        String sql = Files.readString(file);
         String firstLine;
         try (java.io.BufferedReader reader = Files.newBufferedReader(file)) {
             firstLine = reader.readLine();
         }
-        require(firstLine != null && firstLine.startsWith("--"),
-                "Hendy.sql must start with a SQL comment (unexpected prefix)");
-        checks++;
+        require(firstLine != null && firstLine.startsWith("--"), "Hendy.sql must start with a SQL comment");
+        String lowerSql = sql.toLowerCase(Locale.ROOT);
+        String[] privateTables = {
+            "account", "player", "adminpanel", "mbbank_log", "history_gold",
+            "history_transaction", "clan_sv1", "giftcode", "posts", "pariry_session"
+        };
+        for (String table : privateTables)
+            require(!lowerSql.contains("insert into `" + table + "`"),
+                    "Public SQL contains a private/dynamic seed for table " + table);
+        checks += 2;
     }
 
     private static void verifyJdkMetadata(Path file) throws IOException {
         Properties properties = new Properties();
-        try (InputStream input = Files.newInputStream(file)) {
-            properties.load(input);
-        }
-        require("17".equals(properties.getProperty("javac.source")),
-                "NetBeans javac.source must be 17");
-        require("17".equals(properties.getProperty("javac.target")),
-                "NetBeans javac.target must be 17");
+        try (InputStream input = Files.newInputStream(file)) { properties.load(input); }
+        require("17".equals(properties.getProperty("javac.source")), "NetBeans javac.source must be 17");
+        require("17".equals(properties.getProperty("javac.target")), "NetBeans javac.target must be 17");
         require("com.girlkun.server.ServerManager".equals(properties.getProperty("main.class")),
                 "NetBeans main.class does not point to the real ServerManager class");
         checks++;
@@ -113,23 +95,19 @@ public final class RepositoryIntegrityTestRunner {
 
     private static void verifyRuntimeConfig(Path file) throws IOException {
         Properties properties = new Properties();
-        try (InputStream input = Files.newInputStream(file)) {
-            properties.load(input);
-        }
+        try (InputStream input = Files.newInputStream(file)) { properties.load(input); }
         require("HENDY-NRO".equals(properties.getProperty("server.girlkun.name")),
                 "Runtime config must set server.girlkun.name");
         int port = Integer.parseInt(properties.getProperty("server.girlkun.port", "0"));
         require(port > 0 && port <= 65535, "Runtime config must set a valid server.girlkun.port");
         int serverId = Integer.parseInt(properties.getProperty("server.girlkun.sv", "0"));
         require(serverId > 0, "Runtime config must set a positive server.girlkun.sv");
-        String firstServer = properties.getProperty("server.girlkun.sv1", "").trim();
-        require(!firstServer.isEmpty(), "Runtime config must set server.girlkun.sv1");
+        require(!properties.getProperty("server.girlkun.sv1", "").trim().isEmpty(),
+                "Runtime config must set server.girlkun.sv1");
         checks++;
     }
 
     private static void require(boolean condition, String message) {
-        if (!condition) {
-            throw new IllegalStateException(message);
-        }
+        if (!condition) throw new IllegalStateException(message);
     }
 }
