@@ -1,4 +1,4 @@
-name: HENDY-NRO integrity validation
+name: NROHENDY integrity and build validation
 
 on:
   push:
@@ -36,7 +36,7 @@ jobs:
       - name: Report full server build availability
         shell: bash
         run: |
-          required=(GirlkunNetwork.jar girlkundb-1.0.0.jar apache-commons-lang.jar json_simple-1.1.jar lombok.jar okhttp-3.0.0.jar okio-1.6.0.jar)
+          required=(GirlkunNetwork.jar girlkundb-1.0.0.jar apache-commons-lang.jar json_simple-1.1.jar lombok.jar okhttp-3.0.0.jar okio-1.6.0.jar rxjava-3.1.6.jar)
           missing=()
           for file in "${required[@]}"; do
             test -f "HENDY-NRO/lib/$file" || missing+=("$file")
@@ -55,10 +55,10 @@ jobs:
       - name: Upload versioned source archive
         uses: actions/upload-artifact@v4
         with:
-          name: Hendy-NRO-1.0.1-source
+          name: NROHENDY-1.0.2-source
           path: |
-            output/Hendy-NRO-1.0.1-source.zip
-            output/Hendy-NRO-1.0.1-source.zip.sha256
-            output/Hendy-NRO-1.0.1-source.manifest.json
+            output/NROHENDY-1.0.2-source.zip
+            output/NROHENDY-1.0.2-source.zip.sha256
+            output/NROHENDY-1.0.2-source.manifest.json
           if-no-files-found: error
           retention-days: 30

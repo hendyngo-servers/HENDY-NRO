@@ -1,0 +1,11 @@
+# Copy this file to girlkundb.properties. Never commit the local copy.
+girlkun.database.driver=com.mysql.jdbc.Driver
+girlkun.database.host=127.0.0.1
+girlkun.database.port=3306
+girlkun.database.name=hendy
+girlkun.database.user=hendy_app
+girlkun.database.pass=CHANGE_ME
+girlkun.database.min=2
+girlkun.database.max=20
+girlkun.database.lifetime=120000
+girlkun.database.log=false

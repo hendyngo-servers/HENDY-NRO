@@ -1,41 +1,26 @@
 @echo off
-setlocal enabledelayedexpansion
-title HENDY-NRO Game Server
-
-set "JAR_PATH=dist\HENDY-NRO.jar"
+setlocal
+title NROHENDY Game Server
+set "JAR_PATH=dist\NROHENDY.jar"
 set "MIN_MEM=512M"
 set "MAX_MEM=2048M"
-set "LOG_DIR=log"
-
-if not exist "%LOG_DIR%" mkdir "%LOG_DIR%"
-
+if not exist "log" mkdir "log"
 where java >nul 2>nul
-if errorlevel 1 (
-    echo [ERROR] Java runtime not found in PATH. Please install JDK 17 or newer.
-    pause
-    exit /b 1
+if errorlevel 1 (echo [ERROR] JDK 17+ required.& pause & exit /b 1)
+where ant >nul 2>nul
+if errorlevel 1 (echo [ERROR] Apache Ant 1.10+ required.& pause & exit /b 1)
+if not exist "data\config\girlkundb.properties" (
+  powershell -NoProfile -ExecutionPolicy Bypass -File "scripts\setup-db-config.ps1"
+  if errorlevel 1 (echo [ERROR] DB config setup failed.& pause & exit /b 1)
 )
-
 if not exist "%JAR_PATH%" (
-    echo [INFO] %JAR_PATH% not found. Attempting Ant build...
-    where ant >nul 2>nul
-    if errorlevel 1 (
-        echo [ERROR] Build artifact missing and Apache Ant is not installed.
-        pause
-        exit /b 1
-    )
-    call ant jar
-    if errorlevel 1 (
-        echo [ERROR] Build failed. Check compiler output above.
-        pause
-        exit /b 1
-    )
+  call ant clean jar
+  if errorlevel 1 (echo [ERROR] Build failed.& pause & exit /b 1)
 )
-
-echo [INFO] Starting HENDY-NRO server (-Xms%MIN_MEM% -Xmx%MAX_MEM%)...
+if not exist "data\girlkun\map\tile_map_data" echo [WARNING] Binary map data is not restored yet.
+echo [INFO] Starting NROHENDY...
 java -server -Xms%MIN_MEM% -Xmx%MAX_MEM% -Dfile.encoding=UTF-8 -jar "%JAR_PATH%"
 set "EXIT_CODE=%ERRORLEVEL%"
-
-echo [INFO] Server exited with code %EXIT_CODE%.
+echo [INFO] Server stopped with code %EXIT_CODE%.
 pause
 exit /b %EXIT_CODE%

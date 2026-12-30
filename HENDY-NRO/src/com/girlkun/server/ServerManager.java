@@ -40,7 +40,7 @@ public class ServerManager {
 
     public static final Map CLIENTS = new HashMap();
 
-    public static String NAME = "HENDY-NRO";
+    public static String NAME = "NROHENDY";
     public static int PORT = 14445;
 
     private static ServerManager instance;
@@ -152,7 +152,7 @@ public class ServerManager {
         if (botHost == null || botHost.isBlank()
                 || botUsername == null || botUsername.isBlank()
                 || botPassword == null || botPassword.isBlank()) {
-            System.out.println("[HENDY-NRO] Helper bot disabled: configure HENDY_BOT_HOST, "
+            System.out.println("[NROHENDY] Helper bot disabled: configure HENDY_BOT_HOST, "
                     + "HENDY_BOT_USERNAME and HENDY_BOT_PASSWORD to enable it.");
         } else {
             try {

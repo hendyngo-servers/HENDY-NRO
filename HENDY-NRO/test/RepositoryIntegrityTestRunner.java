@@ -31,6 +31,8 @@ public final class RepositoryIntegrityTestRunner {
         verifySql(Path.of("Hendy.sql"));
         verifyJdkMetadata(Path.of("nbproject/project.properties"));
         verifyRuntimeConfig(Path.of("data/girlkun/girlkun.properties"));
+        verifyBuildDependencies(Path.of("build.xml"));
+        verifyDbTemplate(Path.of("data/config/girlkundb.properties.example"));
         System.out.println("PASS: " + checks + " repository-integrity checks succeeded.");
     }
 
@@ -105,8 +107,8 @@ public final class RepositoryIntegrityTestRunner {
     private static void verifyRuntimeConfig(Path file) throws IOException {
         Properties properties = new Properties();
         try (InputStream input = Files.newInputStream(file)) { properties.load(input); }
-        require("HENDY-NRO".equals(properties.getProperty("server.girlkun.name")),
-                "Runtime config must set server.girlkun.name");
+        require("NROHENDY".equals(properties.getProperty("server.girlkun.name")),
+                "Runtime config must set NROHENDY server.girlkun.name");
         int port = Integer.parseInt(properties.getProperty("server.girlkun.port", "0"));
         require(port > 0 && port <= 65535, "Runtime config must set a valid server.girlkun.port");
         int serverId = Integer.parseInt(properties.getProperty("server.girlkun.sv", "0"));
@@ -114,6 +116,25 @@ public final class RepositoryIntegrityTestRunner {
         require(!properties.getProperty("server.girlkun.sv1", "").trim().isEmpty(),
                 "Runtime config must set server.girlkun.sv1");
         checks++;
+    }
+
+    private static void verifyBuildDependencies(Path file) throws IOException {
+        String xml = Files.readString(file);
+        String[] names = {"GirlkunNetwork.jar","girlkundb-1.0.0.jar","apache-commons-lang.jar",
+            "json_simple-1.1.jar","lombok.jar","okhttp-3.0.0.jar","okio-1.6.0.jar","rxjava-3.1.6.jar"};
+        for (String name : names) require(xml.contains(name), "Ant build is missing dependency: " + name);
+        require(xml.contains("NROHENDY.jar"), "Ant build must create NROHENDY.jar");
+        checks += names.length + 1;
+    }
+
+    private static void verifyDbTemplate(Path file) throws IOException {
+        Properties p = new Properties();
+        try (InputStream in = Files.newInputStream(file)) { p.load(in); }
+        require("com.mysql.jdbc.Driver".equals(p.getProperty("girlkun.database.driver")),
+            "GirlkunDB template must use the driver's bundled class name");
+        require("hendy".equals(p.getProperty("girlkun.database.name")), "DB template must target hendy");
+        require("CHANGE_ME".equals(p.getProperty("girlkun.database.pass")), "DB template must not store a live password");
+        checks += 3;
     }
 
     private static void require(boolean condition, String message) {

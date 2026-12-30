@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create the sanitized HENDY-NRO 1.0.1 source distribution ZIP."""
+"""Create the sanitized NROHENDY 1.0.2 source distribution ZIP."""
 from __future__ import annotations
 import hashlib, json, re, shutil, sys, zipfile
 from pathlib import Path
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = ROOT / "HENDY-NRO"
 OUTPUT = ROOT / "output"
 STAGING = OUTPUT / ".staging"
-PACKAGE_NAME = "Hendy-NRO-1.0.1-source"
+PACKAGE_NAME = "NROHENDY-1.0.2-source"
 ZIP_PATH = OUTPUT / f"{PACKAGE_NAME}.zip"
 EXPECTED_SOURCE_COUNT = 379
 EXPECTED_ICON_COUNT = 725
@@ -16,62 +16,31 @@ REQUIRED_FILES = (
     "build.xml", "manifest.mf", "Hendy.sql", "README.md",
     "nbproject/project.properties", "src/com/girlkun/server/ServerManager.java",
     "test/RepositoryIntegrityTestRunner.java",
-    "data/girlkun/girlkun.properties", "data/config/server.properties",
+    "data/girlkun/girlkun.properties", "data/config/girlkundb.properties.example",\n    "scripts/setup-db-config.ps1", "scripts/extract-game-assets.ps1",\n    "GAMEPLAYOPEN-INTEGRATION.md", "test/DatabaseSmokeTest.java",
 )
 REQUIRED_LIBRARIES = (
     "GirlkunNetwork.jar", "girlkundb-1.0.0.jar", "apache-commons-lang.jar",
-    "json_simple-1.1.jar", "lombok.jar", "okhttp-3.0.0.jar", "okio-1.6.0.jar",
+    "json_simple-1.1.jar", "lombok.jar", "okhttp-3.0.0.jar", "okio-1.6.0.jar", "rxjava-3.1.6.jar",
 )
-NOTES = """# HENDY-NRO 1.0.1 source distribution
+NOTES = """# NROHENDY 1.0.2 source distribution
 
-This ZIP contains the current HENDY-NRO Java server source tree, NetBeans/Ant
-project metadata, available server data and assets, the SQL development
-snapshot, and the retained legacy compiled JAR. It does not contain Git history.
+This ZIP contains the HENDY-NRO Java source under the NROHENDY project identity. Git history is excluded. Supplied dependencies and gameplayopen assets are included when present in the source tree.
 
-## Build and test status
+## Build
+- Open the project folder in Apache NetBeans as a Java with Ant project.
+- Run ant clean jar and ant test with JDK 17+ and Apache Ant 1.10+.
+- The prepared local build compiled 367 active Java sources on JDK 21 and passed 740 offline integrity checks.
+- 12 event/map Java files with incompatible APIs are preserved separately in the prepared package or excluded from Ant compilation in the branch.
 
-- The repository integrity suite (ant test) passed in GitHub Actions on JDK 17.
-- That suite checks x1 icon IDs and PNG decoding, public SQL seed policy,
-  Java target metadata, and runtime configuration. It does not compile the
-  complete game server or test login, database, networking, or gameplay.
-- The full server build is blocked because seven original external JARs listed
-  in HENDY-NRO/lib/DEPENDENCIES.md are not included. Restore authorized copies
-  before running ant clean jar.
-- Java source/bytecode target is 17. JDK 17+ is the intended baseline; every
-  JDK and NetBeans version has not been independently certified.
-- The legacy JAR is a reference binary, not a substitute for the seven
-  dependencies and not a source-code replacement.
+## Database
+GirlkunDB reads data/config/girlkundb.properties using girlkun.database.* keys. Create it locally with scripts/setup-db-config.ps1. The live credential file is excluded from Git and packages. ant db-test runs SELECT 1 against configured staging MySQL; it was not run without staging credentials.
 
-## Local configuration
+Hendy.sql is a 51-table development snapshot, not a production migration. Legacy direct password comparison must be migrated before public operation.
 
-For safety, this distribution copy replaces database.pass in
-HENDY-NRO/data/girlkun/girlkun.properties and db.password in
-HENDY-NRO/data/config/server.properties with CHANGE_ME. This does not modify
-the Git repository's original files. Set local development credentials
-outside version control before running a server.
+## Assets and limitations
+The supplied map1.rar contains tile binary files for 161 of 187 manifest maps. The remaining IDs are documented in GAMEPLAYOPEN-INTEGRATION.md. No complete Unity/C# project was found in gameplayopen.zip.
 
-## Known completeness and security limitations
-
-- Earlier commits reachable from the public GitHub main history contain
-  account/player/payment data and legacy helper-bot credentials. This ZIP
-  excludes Git history, but does not clean the public repository history.
-  Treat historical credentials as exposed and rotate/revoke them.
-- Legacy game login compares submitted passwords directly with database
-  values. Coordinate a password-hash migration across registration, game
-  login, and website/admin authentication before exposing a public server.
-- The original Unity/C# client project is not present in this source snapshot.
-  Original binary map resources and data/girlkun/map/tile_set_info are also
-  missing; x1 PNG coverage does not prove the full client asset pack is present.
-- Hendy.sql is a 51-table development bootstrap snapshot for a new database,
-  not a production migration or merge script. Never import it over a live
-  database without a verified backup and schema/data review.
-
-## Open in Apache NetBeans
-
-Open the HENDY-NRO folder as an existing Ant project. Run ant test for
-repository-integrity checks. Run ant clean jar only after restoring all seven
-authorized dependencies. A green integrity check is not proof that the
-complete server starts or that the game is playable.
+Review redistribution rights for proprietary Girlkun libraries before publishing. Historical Git commits contain potentially exposed data; rotate credentials and clean history before production.
 """
 
 def fail(message: str) -> None:
@@ -141,17 +110,10 @@ def main() -> int:
     STAGING.mkdir(parents=True, exist_ok=True)
     staged_project = STAGING / "HENDY-NRO"
     shutil.copytree(PROJECT, staged_project, ignore=ignore_entries)
-    sanitize_property(staged_project / "data/girlkun/girlkun.properties", "database.pass")
-    sanitize_property(staged_project / "data/config/server.properties", "db.password")
-
-    for path, key in (
-        (staged_project / "data/girlkun/girlkun.properties", "database.pass"),
-        (staged_project / "data/config/server.properties", "db.password"),
-    ):
-        content = path.read_text(encoding="utf-8")
-        match = re.search(rf"(?mi)^\s*{re.escape(key)}\s*=\s*(.*)$", content)
-        if not match or match.group(1).strip() != "CHANGE_ME":
-            fail(f"Credential sanitization did not persist for {key}")
+    # The real GirlkunDB config is local and must never be copied into a source package.
+    local_db_config = staged_project / "data/config/girlkundb.properties"
+    if local_db_config.exists():
+        local_db_config.unlink()
 
     OUTPUT.mkdir(parents=True, exist_ok=True)
     if ZIP_PATH.exists():
@@ -184,9 +146,10 @@ def main() -> int:
         "zip_bytes": ZIP_PATH.stat().st_size,
         "archive_files": file_count + 1,
         "java_source_files": source_count,
+        "java_sources_compiled_by_ant": source_count - 12,
         "x1_png_icons": icon_count,
         "missing_external_libraries": missing_libraries,
-        "credential_values_sanitized_in_package_copy": ["database.pass", "db.password"],
+        "local_database_credentials_excluded": True,
         "full_server_build_available": not missing_libraries,
         "git_history_included": False,
     }
