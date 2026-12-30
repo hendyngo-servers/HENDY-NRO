@@ -12,6 +12,13 @@ The current source snapshot does not include the dependency binaries below. The 
 | `okhttp-3.0.0.jar` | OkHttp dependency declared by the NetBeans project |
 | `okio-1.6.0.jar` | Okio dependency declared by the NetBeans project |
 
-The repository currently contains only `legacy/Arriety_HENDY.jar`; it does not contain these seven `lib/` JARs. The legacy JAR is kept as a historical binary and has not been inspected or proven to contain compatible replacements. Do not rename it to one of the required dependency filenames.
+The repository does not contain these seven `lib/` JARs. The only tracked JAR is `legacy/Arriety_HENDY.jar`, which has now been inspected as a ZIP/JAR archive:
+
+- File size: 3,172,607 bytes; 553 archive entries, including 473 `.class` files.
+- All inspected class files have major version 61 (Java 17 bytecode). The manifest says it was created by BellSoft JDK `21.0.13.1+5-LTS`; the build JDK is not the same thing as the class-file target.
+- Its manifest `Class-Path` names the same seven external JARs listed above. They are referenced, not embedded; the archive is not a self-contained/fat JAR.
+- Compiled classes reference `com.girlkun.network.*`, `org.apache.commons.lang.*` (Commons Lang 2 namespace), and `org.json.simple.*`. The exact binary versions and licenses still need verification against the original project files.
+
+Do not rename this compiled server JAR to one of the dependency filenames. Keep `GirlkunNetwork.jar` and `girlkundb-1.0.0.jar` from the original project or another authorized source; do not replace these custom libraries with guessed alternatives. Although OkHttp/Okio are declared in the manifest, retain them until a full source build proves they are unused.
 
 For public or production distribution, verify the exact artifact versions, source, license, and integrity hashes before adding binaries. Keep proprietary Girlkun libraries from the original project owner or another authorized source. Never commit production credentials or private signing material.

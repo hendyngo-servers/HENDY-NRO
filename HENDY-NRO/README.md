@@ -10,7 +10,7 @@ This repository contains the HENDY-NRO Java game-server source, the Girlkun game
 - `Hendy.sql`: schema and seed-data snapshot for the `hendy` database.
 - `sql/compat/`: optional SQL compatibility routines referenced by the Java source.
 - `lib/`: external JARs required by the original NetBeans project; see [lib/DEPENDENCIES.md](lib/DEPENDENCIES.md).
-- `legacy/Arriety_HENDY.jar`: retained legacy binary; it is not a substitute for the missing source dependencies.
+- `legacy/Arriety_HENDY.jar`: inspected compiled Java server JAR; it references, but does not contain, the seven external dependencies listed in `lib/DEPENDENCIES.md`.
 - `build.xml`, `nbproject/`: Apache Ant / NetBeans project configuration.
 - `run.bat`, `run.ps1`: Windows launch scripts.
 
@@ -45,6 +45,20 @@ ant clean jar
 ```
 
 `ant test` checks the numeric x1 icon range, PNG signatures, SQL public-release policy, Java target metadata and runtime configuration. It does not compile the complete server or test game networking. `ant clean jar` requires all JAR dependencies listed above.
+
+### Inspection of the retained compiled JAR
+
+The tracked `legacy/Arriety_HENDY.jar` is 3,172,607 bytes with 553 archive entries and 473 class files. The class files use major version 61 (Java 17 bytecode), while the manifest records BellSoft JDK `21.0.13.1+5-LTS` as the creator. The manifest explicitly lists all seven external JARs in `Class-Path`; none is embedded in this archive. This binary is useful as a reference artifact, not a replacement for the missing libraries or the Java source.
+
+## Related repository audit (2026-12-30)
+
+The connected GitHub repositories were checked for recoverable original client sources:
+
+- `hendyngo-servers/Medusa` currently has only `.gitignore` and `README.md` on `main`; no Medusa Java source or resource tree is present there.
+- `hendyngo-servers/source-client` currently has `README.md` and a one-byte `data/icon/x1` blob; it contains no `.cs`, `.sln`, `.csproj`, or `.unity` project files.
+- The historical `gameplayopen.zip` entry in `source-client` was a zero-byte Git blob and was deleted in commit `d6ac83d0b3a38e27a1cbd62407898a746d02905a`. It is not a recoverable source archive.
+
+These checks cover the connected repositories examined, not every possible local disk, Drive backup, or external repository. The original Unity/C# project and full raw game assets must be recovered from a genuine source backup; this repository will not synthesize substitutes.
 
 ## Icon/resource coverage
 
