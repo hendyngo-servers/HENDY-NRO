@@ -8,6 +8,8 @@ import java.util.Locale;
 import java.util.Properties;
 import java.util.Set;
 import java.util.regex.Matcher;
+import javax.imageio.ImageIO;
+import java.awt.image.BufferedImage;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
@@ -62,6 +64,9 @@ public final class RepositoryIntegrityTestRunner {
         require(actual.length == PNG_SIGNATURE.length, "PNG header is truncated: " + file);
         for (int i = 0; i < PNG_SIGNATURE.length; i++)
             require(actual[i] == PNG_SIGNATURE[i], "Invalid PNG signature: " + file);
+        BufferedImage image = ImageIO.read(file.toFile());
+        require(image != null, "PNG cannot be decoded: " + file);
+        require(image.getWidth() > 0 && image.getHeight() > 0, "PNG has invalid dimensions: " + file);
         checks++;
     }
 
