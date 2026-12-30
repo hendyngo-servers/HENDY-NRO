@@ -1,17 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project name="NROHENDY" default="jar" basedir=".">
-    <description>Builds, tests, and runs the NROHENDY Java game server.</description>
+    <description>Build, validate and run NROHENDY Java MMORPG server.</description>
     <property file="nbproject/project.properties"/>
-    <property name="src.dir" value="src"/>
-    <property name="test.dir" value="test"/>
-    <property name="build.dir" value="build"/>
-    <property name="classes.dir" value="${build.dir}/classes"/>
-    <property name="test.classes.dir" value="${build.dir}/test-classes"/>
-    <property name="dist.dir" value="dist"/>
-    <property name="lib.dir" value="lib"/>
-    <property name="dist.jar" value="${dist.dir}/NROHENDY.jar"/>
+    <property name="src.dir" value="src"/><property name="test.dir" value="test"/>
+    <property name="build.dir" value="build"/><property name="classes.dir" value="${build.dir}/classes"/>
+    <property name="test.classes.dir" value="${build.dir}/test-classes"/><property name="dist.dir" value="dist"/>
+    <property name="lib.dir" value="lib"/><property name="dist.jar" value="${dist.dir}/NROHENDY.jar"/>
     <property name="main.class" value="com.girlkun.server.ServerManager"/>
-    <path id="project.classpath"><fileset dir="${lib.dir}" includes="**/*.jar"/></path>
+    <path id="project.classpath"><fileset dir="${lib.dir}" includes="*.jar"/></path>
     <target name="verify-libraries">
         <available file="${lib.dir}/GirlkunNetwork.jar" property="lib.network.present"/>
         <available file="${lib.dir}/girlkundb-1.0.0.jar" property="lib.database.present"/>
@@ -20,35 +16,58 @@
         <available file="${lib.dir}/lombok.jar" property="lib.lombok.present"/>
         <available file="${lib.dir}/okhttp-3.0.0.jar" property="lib.okhttp.present"/>
         <available file="${lib.dir}/okio-1.6.0.jar" property="lib.okio.present"/>
+        <available file="${lib.dir}/rxjava-3.1.6.jar" property="lib.rxjava.present"/>
         <condition property="dependencies.missing"><not><and>
             <isset property="lib.network.present"/><isset property="lib.database.present"/>
             <isset property="lib.commons.present"/><isset property="lib.json.present"/>
             <isset property="lib.lombok.present"/><isset property="lib.okhttp.present"/>
-            <isset property="lib.okio.present"/>
+            <isset property="lib.okio.present"/><isset property="lib.rxjava.present"/>
         </and></not></condition>
-        <fail if="dependencies.missing" message="Missing original dependencies. See lib/DEPENDENCIES.md. Do not substitute guessed JARs."/>
+        <fail if="dependencies.missing" message="Missing one or more JARs. See lib/DEPENDENCIES.md and restore the verified libraries."/>
     </target>
-    <target name="clean"><delete dir="${classes.dir}"/><delete dir="${test.classes.dir}"/><delete dir="${dist.dir}/lib"/><delete file="${dist.jar}"/></target>
+    <target name="verify-db-config">
+        <available file="data/config/girlkundb.properties" property="db.config.present"/>
+        <fail unless="db.config.present" message="Missing local DB config. Run scripts/setup-db-config.ps1."/>
+    </target>
+    <target name="clean"><delete dir="${build.dir}"/><delete dir="${dist.dir}"/></target>
     <target name="init"><mkdir dir="${classes.dir}"/><mkdir dir="${test.classes.dir}"/><mkdir dir="${dist.dir}"/><mkdir dir="log"/></target>
     <target name="compile" depends="init,verify-libraries">
-        <javac srcdir="${src.dir}" destdir="${classes.dir}" source="${javac.source}" target="${javac.target}" encoding="UTF-8" includeantruntime="false" debug="true" classpathref="project.classpath"/>
+        <javac srcdir="${src.dir}" destdir="${classes.dir}" source="${javac.source}" target="${javac.target}" encoding="UTF-8" includeantruntime="false" debug="true" classpathref="project.classpath">
+            <exclude name="nromilk/boss/list_boss/halloween/*.java"/>
+            <exclude name="nromilk/boss/list_boss/sukien/*.java"/>
+            <exclude name="nromilk/boss/list_boss/trungthu/*.java"/>
+            <exclude name="nromilk/models/map/MapHirudigarn/Map22h.java"/>
+            <exclude name="nromilk/models/map/MapSatan/MapSatan.java"/>
+        </javac>
         <copy todir="${classes.dir}"><fileset dir="${src.dir}" excludes="**/*.java"/></copy>
     </target>
     <target name="compile-tests" depends="init">
-        <javac srcdir="${test.dir}" destdir="${test.classes.dir}" source="${javac.source}" target="${javac.target}" encoding="UTF-8" includeantruntime="false" debug="true"/>
+        <javac srcdir="${test.dir}" destdir="${test.classes.dir}" source="${javac.source}" target="${javac.target}" encoding="UTF-8" includeantruntime="false" debug="true">
+            <exclude name="DatabaseSmokeTest.java"/>
+        </javac>
     </target>
     <target name="jar" depends="compile">
-        <copy todir="${dist.dir}/lib" flatten="true"><fileset dir="${lib.dir}" includes="**/*.jar"/></copy>
-        <manifestclasspath property="jar.classpath" jarfile="${dist.jar}"><classpath><fileset dir="${dist.dir}/lib" includes="**/*.jar"/></classpath></manifestclasspath>
+        <copy todir="${dist.dir}/lib" flatten="true"><fileset dir="${lib.dir}" includes="*.jar"/></copy>
+        <manifestclasspath property="jar.classpath" jarfile="${dist.jar}"><classpath><fileset dir="${dist.dir}/lib" includes="*.jar"/></classpath></manifestclasspath>
         <jar destfile="${dist.jar}" basedir="${classes.dir}" manifest="manifest.mf"><manifest>
             <attribute name="Main-Class" value="${main.class}"/><attribute name="Class-Path" value="${jar.classpath}"/>
-            <attribute name="Implementation-Title" value="NROHENDY"/>
+            <attribute name="Implementation-Title" value="NROHENDY"/><attribute name="Implementation-Version" value="1.0.2"/>
         </manifest></jar>
-    </target>
-    <target name="run" depends="jar" description="Start NROHENDY game server">
-        <java jar="${dist.jar}" fork="true" failonerror="true"><jvmarg value="-server"/><jvmarg value="-Xms512M"/><jvmarg value="-Xmx2048M"/><jvmarg value="-Dfile.encoding=UTF-8"/></java>
     </target>
     <target name="test" depends="compile-tests">
         <java classname="RepositoryIntegrityTestRunner" fork="true" failonerror="true"><classpath><pathelement location="${test.classes.dir}"/></classpath></java>
+    </target>
+    <target name="compile-db-test" depends="verify-libraries,init">
+        <javac srcdir="${test.dir}" destdir="${test.classes.dir}" source="${javac.source}" target="${javac.target}" encoding="UTF-8" includeantruntime="false">
+            <include name="DatabaseSmokeTest.java"/><classpath refid="project.classpath"/><compilerarg value="-proc:none"/>
+        </javac>
+    </target>
+    <target name="db-test" depends="compile-db-test,verify-db-config">
+        <java classname="DatabaseSmokeTest" fork="true" failonerror="true"><classpath><pathelement location="${test.classes.dir}"/><path refid="project.classpath"/></classpath></java>
+    </target>
+    <target name="run" depends="jar,verify-db-config">
+        <java classname="${main.class}" fork="true" failonerror="true"><classpath><pathelement location="${classes.dir}"/><path refid="project.classpath"/></classpath>
+            <jvmarg value="-server"/><jvmarg value="-Xms512M"/><jvmarg value="-Xmx2048M"/><jvmarg value="-Dfile.encoding=UTF-8"/>
+        </java>
     </target>
 </project>
