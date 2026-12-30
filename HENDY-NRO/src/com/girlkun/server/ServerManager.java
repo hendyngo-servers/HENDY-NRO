@@ -129,16 +129,36 @@ public class ServerManager {
             java.util.logging.Logger.getLogger(BossManager.class.getName()).log(Level.SEVERE, null, ex);
         }
 
-        try {
-            MySession session = new MySession(new Socket("14.225.219.176", 14445));
-            session.version = 231;
-            session.login("adminnotify", "linh2k1");
-            if (session.isConnected() && session.player != null) {
-                Manager.medusa = session.player;
-                Manager.medusa.isBot = true;
+        // Optional Medusa helper bot. Keep credentials and destination out of source control.
+        String botHost = System.getenv("HENDY_BOT_HOST");
+        String botPortValue = System.getenv("HENDY_BOT_PORT");
+        String botUsername = System.getenv("HENDY_BOT_USERNAME");
+        String botPassword = System.getenv("HENDY_BOT_PASSWORD");
+        String botVersionValue = System.getenv("HENDY_BOT_VERSION");
+
+        if (botHost == null || botHost.isBlank()
+                || botUsername == null || botUsername.isBlank()
+                || botPassword == null || botPassword.isBlank()) {
+            System.out.println("[HENDY-NRO] Helper bot disabled: configure HENDY_BOT_HOST, "
+                    + "HENDY_BOT_USERNAME and HENDY_BOT_PASSWORD to enable it.");
+        } else {
+            try {
+                int botPort = Integer.parseInt(
+                        botPortValue == null || botPortValue.isBlank() ? "14445" : botPortValue);
+                int botVersion = Integer.parseInt(
+                        botVersionValue == null || botVersionValue.isBlank() ? "231" : botVersionValue);
+                MySession botSession = new MySession(new Socket(botHost, botPort));
+                botSession.version = botVersion;
+                botSession.login(botUsername, botPassword);
+                if (botSession.isConnected() && botSession.player != null) {
+                    Manager.medusa = botSession.player;
+                    Manager.medusa.isBot = true;
+                } else {
+                    System.out.println("[HENDY-NRO] Helper bot connection did not complete login.");
+                }
+            } catch (Exception e) {
+                Logger.logException(ServerManager.class, e, "lỗi load bot");
             }
-        } catch (Exception e) {
-            Logger.logException(ServerManager.class, e, "lỗi load bot");
         }
     }
 

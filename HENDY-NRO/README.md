@@ -4,7 +4,7 @@ This repository contains the HENDY-NRO Java game-server source, the Girlkun game
 
 ## Repository layout
 
-- `src/`: Java server source (380 `.java` files in the inspected snapshot).
+- `src/`: Java server source (379 `.java` files in the inspected snapshot).
 - `data/girlkun/`: server-side data tables, map/item/mob templates, image-version indexes, text resources, and icon files.
 - `data/config/server.properties`: secondary server configuration sample.
 - `Hendy.sql`: schema and seed-data snapshot for the `hendy` database.
@@ -60,6 +60,14 @@ The source contains legacy authentication logic that compares the supplied accou
 
 The leaderboard source also calls the SQL function `SPLIT_STR`; it is not defined in `Hendy.sql`. See [sql/README.md](sql/README.md) and the optional compatibility routine before using those leaderboard queries.
 
-## Runtime configuration
+## Runtime configuration and security blockers
 
-Review both `data/girlkun/girlkun.properties` and `data/config/server.properties` for the environment in which the server will run. Set a least-privilege database account and a strong password locally; do not commit production credentials. The code and its external database/network libraries must be checked together before assuming that every property in these files is consumed at runtime.
+`Manager.loadProperties()` reads the `server.girlkun.*` keys from `data/girlkun/girlkun.properties`. In particular, `server.girlkun.sv1` must be present: the legacy loader builds `DataGame.LINK_IP_PORT` from that key and otherwise fails while taking a substring of an empty value. The checked-in configuration now supplies a local development address; replace it with the correct advertised host before public launch.
+
+The default `server.girlkun.local=true` avoids the legacy startup branch that otherwise updates `last_time_login` and `last_time_logout` for every account. Review that global timestamp update before setting LOCAL=false in production. This update does not change account passwords or player inventories, and no production database was accessed here.
+
+The Medusa helper-bot login is now optional and reads its destination/account from environment variables: `HENDY_BOT_HOST`, `HENDY_BOT_PORT` (default 14445), `HENDY_BOT_USERNAME`, `HENDY_BOT_PASSWORD`, and optional `HENDY_BOT_VERSION` (default 231). Do not put these values in Git or in the public properties file. The bot remains disabled unless host, username, and password are supplied.
+
+Legacy game authentication still compares the supplied password directly against the database value. The account table's password migration must be coordinated across registration, game login, and any website/admin login before public deployment. The required Girlkun network/database JARs are missing here, so the exact runtime handling of the `database.*` properties and DB-password environment injection cannot yet be verified.
+
+The source references `data/girlkun/map/tile_set_info`, but that file is not present in this snapshot; the map directories contain JSON manifests/indexes rather than the original binary map/image files. The original Unity/C# client files are also absent. Do not create placeholder map data or claim the client/resource bundle is complete.
