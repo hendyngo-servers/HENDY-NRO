@@ -124,5 +124,15 @@
     936,
     938,
     939
-  ]
+  ],
+  "sourceDirectory": "public/assets/aistudio",
+  "checkedInPngFiles": 725,
+  "checkedInIdRange": [
+    0,
+    724
+  ],
+  "availableZoomLevels": [
+    "x1"
+  ],
+  "coverageNote": "The source tree references icon IDs beyond 724 (for example 927, 938 and 939); the original complete icon archive is still required for full coverage."
 }
