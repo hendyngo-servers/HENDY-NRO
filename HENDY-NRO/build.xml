@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="HENDY-NRO" default="jar" basedir=".">
+    <description>Builds, tests, and runs the HENDY-NRO Java online game server.</description>
+
+    <property file="nbproject/project.properties"/>
+
+    <property name="src.dir" value="src"/>
+    <property name="test.dir" value="test"/>
+    <property name="build.dir" value="build"/>
+    <property name="classes.dir" value="${build.dir}/classes"/>
+    <property name="test.classes.dir" value="${build.dir}/test-classes"/>
+    <property name="dist.dir" value="dist"/>
+    <property name="lib.dir" value="lib"/>
+    <property name="dist.jar" value="${dist.dir}/HENDY-NRO.jar"/>
+    <property name="main.class" value="com.girlkun.server.ServerManager"/>
+
+    <path id="project.classpath">
+        <fileset dir="${lib.dir}" includes="**/*.jar"/>
+    </path>
+
+    <target name="verify-libraries" description="Check the dependency JARs declared by NetBeans">
+        <available file="${lib.dir}/GirlkunNetwork.jar" property="lib.network.present"/>
+        <available file="${lib.dir}/girlkundb-1.0.0.jar" property="lib.database.present"/>
+        <available file="${lib.dir}/apache-commons-lang.jar" property="lib.commons.present"/>
+        <available file="${lib.dir}/json_simple-1.1.jar" property="lib.json.present"/>
+        <available file="${lib.dir}/lombok.jar" property="lib.lombok.present"/>
+        <available file="${lib.dir}/okhttp-3.0.0.jar" property="lib.okhttp.present"/>
+        <available file="${lib.dir}/okio-1.6.0.jar" property="lib.okio.present"/>
+        <condition property="dependencies.missing">
+            <not>
+                <and>
+                    <isset property="lib.network.present"/>
+                    <isset property="lib.database.present"/>
+                    <isset property="lib.commons.present"/>
+                    <isset property="lib.json.present"/>
+                    <isset property="lib.lombok.present"/>
+                    <isset property="lib.okhttp.present"/>
+                    <isset property="lib.okio.present"/>
+                </and>
+            </not>
+        </condition>
+        <fail if="dependencies.missing"
+              message="Required JARs are missing from lib/. Restore the seven dependencies listed in lib/DEPENDENCIES.md before compiling."/>
+    </target>
+
+    <target name="clean" description="Remove generated build artifacts">
+        <delete dir="${classes.dir}"/>
+        <delete dir="${test.classes.dir}"/>
+        <delete dir="${dist.dir}/lib"/>
+        <delete file="${dist.jar}"/>
+    </target>
+
+    <target name="init">
+        <mkdir dir="${classes.dir}"/>
+        <mkdir dir="${test.classes.dir}"/>
+        <mkdir dir="${dist.dir}"/>
+        <mkdir dir="log"/>
+    </target>
+
+    <target name="compile" depends="init,verify-libraries" description="Compile Java server sources">
+        <javac srcdir="${src.dir}"
+               destdir="${classes.dir}"
+               source="${javac.source}"
+               target="${javac.target}"
+               encoding="UTF-8"
+               includeantruntime="false"
+               debug="true"
+               classpathref="project.classpath"/>
+        <copy todir="${classes.dir}">
+            <fileset dir="${src.dir}" excludes="**/*.java"/>
+        </copy>
+    </target>
+
+    <target name="compile-tests" depends="init" description="Compile repository-integrity tests without server dependencies">
+        <javac srcdir="${test.dir}"
+               destdir="${test.classes.dir}"
+               source="${javac.source}"
+               target="${javac.target}"
+               encoding="UTF-8"
+               includeantruntime="false"
+               debug="true"/>
+    </target>
+
+    <target name="jar" depends="compile" description="Package runnable JAR in dist/">
+        <copy todir="${dist.dir}/lib" flatten="true">
+            <fileset dir="${lib.dir}" includes="**/*.jar"/>
+        </copy>
+        <manifestclasspath property="jar.classpath" jarfile="${dist.jar}">
+            <classpath>
+                <fileset dir="${dist.dir}/lib" includes="**/*.jar"/>
+            </classpath>
+        </manifestclasspath>
+        <jar destfile="${dist.jar}" basedir="${classes.dir}" manifest="manifest.mf">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+                <attribute name="Class-Path" value="${jar.classpath}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="run" depends="jar" description="Start HENDY-NRO game server">
+        <java jar="${dist.jar}" fork="true" failonerror="true">
+            <jvmarg value="-server"/>
+            <jvmarg value="-Xms512M"/>
+            <jvmarg value="-Xmx2048M"/>
+            <jvmarg value="-Dfile.encoding=UTF-8"/>
+        </java>
+    </target>
+
+    <target name="test" depends="compile-tests" description="Validate repository assets and build metadata">
+        <java classname="RepositoryIntegrityTestRunner" fork="true" failonerror="true">
+            <classpath>
+                <pathelement location="${test.classes.dir}"/>
+            </classpath>
+        </java>
+    </target>
+</project>

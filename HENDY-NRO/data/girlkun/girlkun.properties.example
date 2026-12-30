@@ -1,0 +1,57 @@
+# HENDY-NRO Girlkun Configuration Template
+# Copy to girlkun.properties and replace the local/public values as needed.
+# These server.girlkun.* keys are read directly by Manager.loadProperties().
+# Keep LOCAL=true until the legacy account timestamp reset has been reviewed.
+server.girlkun.name=HENDY-NRO
+server.girlkun.port=14445
+server.girlkun.sv=1
+# Format: server-name-server-id:advertised-host:game-port (Manager appends :0)
+server.girlkun.sv1=HENDY-NRO-1:127.0.0.1:14445
+server.girlkun.waitlogin=10
+server.girlkun.maxperip=3
+server.girlkun.maxplayer=2000000
+server.girlkun.expserver=5
+server.girlkun.local=true
+
+# Legacy aliases retained for older tools.
+server.sv=1
+server.name=HENDY-NRO
+server.host=0.0.0.0
+server.port=14445
+server.girlkun=true
+server.girlkun.path=data/girlkun/
+server.max_per_ip=3
+server.max_player=2000000
+server.exp_server=5
+server.debug=false
+server.maintenance=false
+
+# Database settings historically consumed by external GirlkunDB code.
+# Replace with a dedicated least-privilege development/production account.
+database.driver=com.mysql.cj.jdbc.Driver
+database.host=127.0.0.1
+database.port=3306
+database.name=hendy
+database.user=YOUR_DB_USER
+database.pass=YOUR_DB_PASSWORD
+database.min=5
+database.max=30
+
+data.img_version=data/girlkun/data_img_version
+data.lucky_round=data/girlkun/data_lucky_round_reward
+data.lucky_round_special=data/girlkun/data_lucky_round_reward_special
+data.effdata=data/girlkun/effdata
+data.effect=data/girlkun/effect
+data.img_by_name=data/girlkun/img_by_name
+data.item_bg_temp=data/girlkun/item_bg_temp
+data.map=data/girlkun/map
+data.map1=data/girlkun/map1
+data.icon=data/girlkun/icon
+data.mob=data/girlkun/mob
+data.mob_reward=data/girlkun/mob_mob_reward
+data.mobtemplate=data/girlkun/mobtemplate
+data.notify=data/girlkun/notify
+data.res=data/girlkun/res
+data.update_data=data/girlkun/update_data
+data.reward_file=data/girlkun/reward.data
+data.menu_npc=data/girlkun/menunpc.txt

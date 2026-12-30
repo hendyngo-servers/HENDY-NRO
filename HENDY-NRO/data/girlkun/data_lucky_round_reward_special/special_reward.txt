@@ -1,0 +1,7 @@
+# format: itemTempId|quantity|weight|optionId:param|note
+457|10|30|0:0|Thoi vang x10
+14|1|20|0:0|Ngoc rong 1 sao
+15|1|20|0:0|Ngoc rong 2 sao
+16|1|15|0:0|Ngoc rong 3 sao
+380|1|10|0:0|Capsule ky bi
+1401|5|5|0:0|Event item

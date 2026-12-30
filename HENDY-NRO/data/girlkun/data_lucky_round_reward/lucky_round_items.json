@@ -1,0 +1,43 @@
+{
+  "pool": "standard",
+  "costGold": 500000,
+  "costGem": 1,
+  "entries": [
+    {
+      "itemId": 13,
+      "minQty": 1,
+      "maxQty": 5,
+      "weight": 40
+    },
+    {
+      "itemId": 457,
+      "minQty": 1,
+      "maxQty": 3,
+      "weight": 20
+    },
+    {
+      "itemId": 220,
+      "minQty": 1,
+      "maxQty": 2,
+      "weight": 15
+    },
+    {
+      "itemId": 221,
+      "minQty": 1,
+      "maxQty": 2,
+      "weight": 12
+    },
+    {
+      "itemId": 222,
+      "minQty": 1,
+      "maxQty": 2,
+      "weight": 10
+    },
+    {
+      "itemId": 14,
+      "minQty": 1,
+      "maxQty": 1,
+      "weight": 3
+    }
+  ]
+}

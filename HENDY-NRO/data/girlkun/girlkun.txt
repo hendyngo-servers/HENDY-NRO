@@ -1,0 +1,27 @@
+# HENDY-NRO Girlkun Data Directory Manifest
+# Generated from HENDY-NRO/Hendy.sql (database: hendy)
+
+Subdirectories:
+- data_img_version/                : Image version manifests (x1-x4) from `small_version`
+- data_lucky_round_reward/         : Standard lucky round reward pools
+- data_lucky_round_reward_special/ : Special/rare lucky round reward pools
+- effdata/                         : Effect frame definitions and timing metadata
+- effect/                          : Effect sprite asset folders (x1-x4) & manifest
+- icon/                            : Icon index (x1-x4) across items, skills, NPCs, flags
+- img_by_name/                     : Mount/effect named sprite table from `img_by_name`
+- item_bg_temp/                    : Background item layers from `bg_item_template`
+- map/                             : Primary map templates, waypoints, mob/NPC spawns (187 maps)
+- map1/                            : Secondary/event map template mirror
+- mob/                             : Mob sprite asset directories (x1-x4) & index
+- mob_mob_reward/                  : Per-mob loot drop rules mapped to `item_template`
+- mobtemplate/                     : Full mob template exports from `mob_template` (90 mobs)
+- notify/                          : Broadcast notices, welcome banner, maintenance notice
+- res/                             : Resource asset roots (x1-x4) & small version cache
+- update_data/                     : Static client sync data (nclass, caption, part, skill, type_item, head_avatar, item_option_template)
+
+Root Files:
+- girlkun.properties               : Active Girlkun data/server configuration
+- girlkun.properties.example       : Safe configuration template
+- girlkun.txt                      : This directory overview
+- menunpc.txt                      : NPC dialog menu index generated from `npc_template` & `shop`
+- reward.data                      : Consolidated reward table (starter, giftcode, lucky round, mob drops)

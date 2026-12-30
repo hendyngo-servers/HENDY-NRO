@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "effects": [
+    {
+      "id": 1,
+      "name": "aura_earth",
+      "frames": 4,
+      "loop": true
+    },
+    {
+      "id": 2,
+      "name": "aura_namek",
+      "frames": 4,
+      "loop": true
+    },
+    {
+      "id": 3,
+      "name": "aura_saiyan",
+      "frames": 4,
+      "loop": true
+    },
+    {
+      "id": 10,
+      "name": "hit_spark",
+      "frames": 3,
+      "loop": false
+    },
+    {
+      "id": 20,
+      "name": "kame_charge",
+      "frames": 6,
+      "loop": true
+    }
+  ]
+}

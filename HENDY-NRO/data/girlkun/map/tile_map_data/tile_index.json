@@ -1,0 +1,1311 @@
+[
+  {
+    "id": 0,
+    "name": "Làng Aru",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 1,
+    "name": "Đồi hoa cúc",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 2,
+    "name": "Thung lũng tre",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 3,
+    "name": "Rừng nấm",
+    "tileId": 2,
+    "bgId": 1,
+    "bgType": 0
+  },
+  {
+    "id": 4,
+    "name": "Rừng xương",
+    "tileId": 2,
+    "bgId": 1,
+    "bgType": 0
+  },
+  {
+    "id": 5,
+    "name": "Đảo Kamê",
+    "tileId": 3,
+    "bgId": 2,
+    "bgType": 0
+  },
+  {
+    "id": 6,
+    "name": "Đông Karin",
+    "tileId": 4,
+    "bgId": 3,
+    "bgType": 0
+  },
+  {
+    "id": 7,
+    "name": "Làng Mori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 8,
+    "name": "Đồi nấm tím",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 9,
+    "name": "Thị trấn Moori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 10,
+    "name": "Thung lũng Namếc",
+    "tileId": 6,
+    "bgId": 5,
+    "bgType": 0
+  },
+  {
+    "id": 11,
+    "name": "Thung lũng Maima",
+    "tileId": 7,
+    "bgId": 6,
+    "bgType": 0
+  },
+  {
+    "id": 12,
+    "name": "Vực maima",
+    "tileId": 7,
+    "bgId": 6,
+    "bgType": 0
+  },
+  {
+    "id": 13,
+    "name": "Đảo Guru",
+    "tileId": 8,
+    "bgId": 7,
+    "bgType": 0
+  },
+  {
+    "id": 14,
+    "name": "Làng Kakarot",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 15,
+    "name": "Đồi hoang",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 16,
+    "name": "Làng Plant",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 17,
+    "name": "Rừng nguyên sinh",
+    "tileId": 10,
+    "bgId": 9,
+    "bgType": 0
+  },
+  {
+    "id": 18,
+    "name": "Rừng thông Xayda",
+    "tileId": 10,
+    "bgId": 9,
+    "bgType": 0
+  },
+  {
+    "id": 19,
+    "name": "Thành phố Vegeta",
+    "tileId": 11,
+    "bgId": 10,
+    "bgType": 0
+  },
+  {
+    "id": 20,
+    "name": "Vách núi đen",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 21,
+    "name": "Nhà Gôhan",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 22,
+    "name": "Nhà Moori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 23,
+    "name": "Nhà Broly",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 24,
+    "name": "Trạm tàu Trái Đất",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 25,
+    "name": "Trạm tàu Namếc",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 26,
+    "name": "Trạm tàu Xayda",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 27,
+    "name": "Rừng Bamboo",
+    "tileId": 2,
+    "bgId": 1,
+    "bgType": 0
+  },
+  {
+    "id": 28,
+    "name": "Rừng dương xỉ",
+    "tileId": 2,
+    "bgId": 1,
+    "bgType": 0
+  },
+  {
+    "id": 29,
+    "name": "Nam Kamê",
+    "tileId": 3,
+    "bgId": 2,
+    "bgType": 0
+  },
+  {
+    "id": 30,
+    "name": "Đảo Bulông",
+    "tileId": 3,
+    "bgId": 2,
+    "bgType": 0
+  },
+  {
+    "id": 31,
+    "name": "Núi hoa vàng",
+    "tileId": 7,
+    "bgId": 6,
+    "bgType": 0
+  },
+  {
+    "id": 32,
+    "name": "Núi hoa tím",
+    "tileId": 7,
+    "bgId": 6,
+    "bgType": 0
+  },
+  {
+    "id": 33,
+    "name": "Nam Guru",
+    "tileId": 8,
+    "bgId": 7,
+    "bgType": 0
+  },
+  {
+    "id": 34,
+    "name": "Đông Nam Guru",
+    "tileId": 8,
+    "bgId": 7,
+    "bgType": 0
+  },
+  {
+    "id": 35,
+    "name": "Rừng cọ",
+    "tileId": 10,
+    "bgId": 9,
+    "bgType": 0
+  },
+  {
+    "id": 36,
+    "name": "Rừng đá Xayda",
+    "tileId": 10,
+    "bgId": 9,
+    "bgType": 0
+  },
+  {
+    "id": 37,
+    "name": "Thung lũng đen",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 38,
+    "name": "Bờ vực đen",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 39,
+    "name": "Vách núi Aru",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 40,
+    "name": "Vách núi Moori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 41,
+    "name": "Vực Plant",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 42,
+    "name": "Vách núi Aru",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 43,
+    "name": "Vách núi Moori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 44,
+    "name": "Vách núi Kakarot",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 45,
+    "name": "Thần điện",
+    "tileId": 13,
+    "bgId": 12,
+    "bgType": 0
+  },
+  {
+    "id": 46,
+    "name": "Tháp Karin",
+    "tileId": 13,
+    "bgId": 12,
+    "bgType": 0
+  },
+  {
+    "id": 47,
+    "name": "Rừng Karin",
+    "tileId": 4,
+    "bgId": 3,
+    "bgType": 0
+  },
+  {
+    "id": 48,
+    "name": "Hành tinh Kaio",
+    "tileId": 13,
+    "bgId": 12,
+    "bgType": 0
+  },
+  {
+    "id": 49,
+    "name": "Phòng tập thời gian",
+    "tileId": 14,
+    "bgId": 13,
+    "bgType": 0
+  },
+  {
+    "id": 50,
+    "name": "Thánh địa Kaio",
+    "tileId": 10,
+    "bgId": 11,
+    "bgType": 1
+  },
+  {
+    "id": 51,
+    "name": "Đấu trường",
+    "tileId": 15,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 52,
+    "name": "Đại hội võ thuật",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 53,
+    "name": "Tường thành 1",
+    "tileId": 16,
+    "bgId": 8,
+    "bgType": 1
+  },
+  {
+    "id": 54,
+    "name": "Tầng 3",
+    "tileId": 17,
+    "bgId": 8,
+    "bgType": 1
+  },
+  {
+    "id": 55,
+    "name": "Tầng 1",
+    "tileId": 17,
+    "bgId": -1,
+    "bgType": 0
+  },
+  {
+    "id": 56,
+    "name": "Tầng 2",
+    "tileId": 17,
+    "bgId": -1,
+    "bgType": 0
+  },
+  {
+    "id": 57,
+    "name": "Tầng 4",
+    "tileId": 17,
+    "bgId": -1,
+    "bgType": 0
+  },
+  {
+    "id": 58,
+    "name": "Tường thành 2",
+    "tileId": 16,
+    "bgId": 8,
+    "bgType": 1
+  },
+  {
+    "id": 59,
+    "name": "Tường thành 3",
+    "tileId": 16,
+    "bgId": 8,
+    "bgType": 1
+  },
+  {
+    "id": 60,
+    "name": "Trại độc nhãn 1",
+    "tileId": 18,
+    "bgId": 8,
+    "bgType": 2
+  },
+  {
+    "id": 61,
+    "name": "Trại độc nhãn 2",
+    "tileId": 18,
+    "bgId": 8,
+    "bgType": 2
+  },
+  {
+    "id": 62,
+    "name": "Trại độc nhãn 3",
+    "tileId": 18,
+    "bgId": 8,
+    "bgType": 2
+  },
+  {
+    "id": 63,
+    "name": "Trại lính Fide",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 64,
+    "name": "Núi dây leo",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 65,
+    "name": "Núi cây quỷ",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 66,
+    "name": "Trại qủy già",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 67,
+    "name": "Vực chết",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 68,
+    "name": "Thung lũng Nappa",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 69,
+    "name": "Vực cấm",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 70,
+    "name": "Núi Appule",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 71,
+    "name": "Căn cứ Raspberry",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 72,
+    "name": "Thung lũng Raspberry",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 73,
+    "name": "Thung lũng chết",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 74,
+    "name": "Đồi cây Fide",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 75,
+    "name": "Khe núi tử thần",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 76,
+    "name": "Núi đá",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 77,
+    "name": "Rừng đá",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 78,
+    "name": "78",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 79,
+    "name": "Núi khỉ đỏ",
+    "tileId": 19,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 80,
+    "name": "Núi khỉ vàng",
+    "tileId": 19,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 81,
+    "name": "Hang quỷ chim",
+    "tileId": 20,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 82,
+    "name": "Núi khỉ đen",
+    "tileId": 20,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 83,
+    "name": "Hang khỉ đen",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 84,
+    "name": "Siêu Thị",
+    "tileId": 11,
+    "bgId": 8,
+    "bgType": 2
+  },
+  {
+    "id": 85,
+    "name": "Hành tinh M-2",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 86,
+    "name": "Hành tinh Polaris",
+    "tileId": 6,
+    "bgId": 5,
+    "bgType": 0
+  },
+  {
+    "id": 87,
+    "name": "Hành tinh Cretaceous",
+    "tileId": 11,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 88,
+    "name": "Hành tinh Monmaasu",
+    "tileId": 8,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 89,
+    "name": "Hành tinh Rudeeze",
+    "tileId": 3,
+    "bgId": 1,
+    "bgType": 0
+  },
+  {
+    "id": 90,
+    "name": "Hành tinh Gelbo",
+    "tileId": 10,
+    "bgId": 7,
+    "bgType": 0
+  },
+  {
+    "id": 91,
+    "name": "Hành tinh Tigere",
+    "tileId": 1,
+    "bgId": 8,
+    "bgType": 1
+  },
+  {
+    "id": 92,
+    "name": "Thành phố phía đông",
+    "tileId": 22,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 93,
+    "name": "Thành phố phía nam",
+    "tileId": 22,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 94,
+    "name": "Đảo Balê",
+    "tileId": 22,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 95,
+    "name": "95",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 96,
+    "name": "Cao nguyên",
+    "tileId": 22,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 97,
+    "name": "Thành phố phía bắc",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 98,
+    "name": "Ngọn núi phía bắc",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 99,
+    "name": "Thung lũng phía bắc",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 100,
+    "name": "Thị trấn Ginder",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 101,
+    "name": "101",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 102,
+    "name": "Nhà Bunma",
+    "tileId": 22,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 103,
+    "name": "Võ đài Xên bọ hung",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 104,
+    "name": "Sân sau siêu thị",
+    "tileId": 11,
+    "bgId": 8,
+    "bgType": 2
+  },
+  {
+    "id": 105,
+    "name": "Cánh đồng tuyết",
+    "tileId": 24,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 106,
+    "name": "Rừng tuyết",
+    "tileId": 24,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 107,
+    "name": "Núi tuyết",
+    "tileId": 24,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 108,
+    "name": "Dòng sông băng",
+    "tileId": 25,
+    "bgId": 8,
+    "bgType": 5
+  },
+  {
+    "id": 109,
+    "name": "Rừng băng",
+    "tileId": 25,
+    "bgId": 8,
+    "bgType": 5
+  },
+  {
+    "id": 110,
+    "name": "Hang băng",
+    "tileId": 25,
+    "bgId": 8,
+    "bgType": 5
+  },
+  {
+    "id": 111,
+    "name": "Đông Nam Karin",
+    "tileId": 4,
+    "bgId": 3,
+    "bgType": 0
+  },
+  {
+    "id": 112,
+    "name": "Võ đài Unknow",
+    "tileId": 26,
+    "bgId": 15,
+    "bgType": 0
+  },
+  {
+    "id": 113,
+    "name": "Đại hội võ thuật",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 114,
+    "name": "Cổng phi thuyền",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 2
+  },
+  {
+    "id": 115,
+    "name": "Phòng chờ",
+    "tileId": 12,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 116,
+    "name": "116",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 117,
+    "name": "Cửa Ải 1",
+    "tileId": 12,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 118,
+    "name": "Cửa Ải 2",
+    "tileId": 13,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 119,
+    "name": "Cửa Ải 3",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 2
+  },
+  {
+    "id": 120,
+    "name": "Phòng chỉ huy",
+    "tileId": 12,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 121,
+    "name": "121",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 122,
+    "name": "Ngũ hành sơn 3",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 123,
+    "name": "Ngũ hành sơn 1",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 124,
+    "name": "Ngũ hành sơn 2",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 125,
+    "name": "125",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 126,
+    "name": "Thành phố Santa",
+    "tileId": 11,
+    "bgId": 10,
+    "bgType": 0
+  },
+  {
+    "id": 127,
+    "name": "Cổng phi thuyền",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 2
+  },
+  {
+    "id": 128,
+    "name": "Bụng Mabư",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 0
+  },
+  {
+    "id": 129,
+    "name": "Đại hội võ thuật",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 130,
+    "name": "130",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 131,
+    "name": "Hành Tinh Yardart",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 132,
+    "name": "Hành Tinh Yardart 2",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 133,
+    "name": "Hành Tinh Yardart 3",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 134,
+    "name": "134",
+    "tileId": 1,
+    "bgId": 1,
+    "bgType": 1
+  },
+  {
+    "id": 135,
+    "name": "Động hải tặc",
+    "tileId": 28,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 136,
+    "name": "Hang Bạch Tuộc",
+    "tileId": 28,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 137,
+    "name": "Động kho báu",
+    "tileId": 28,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 138,
+    "name": "Cảng hải tặc",
+    "tileId": 28,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 139,
+    "name": "Hành tinh Potaufeu",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 140,
+    "name": "Hang động Potaufeu",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 141,
+    "name": "Con đường rắn độc",
+    "tileId": 14,
+    "bgId": 0,
+    "bgType": 5
+  },
+  {
+    "id": 142,
+    "name": "Con đường rắn độc",
+    "tileId": 14,
+    "bgId": 0,
+    "bgType": 5
+  },
+  {
+    "id": 143,
+    "name": "Con đường rắn độc",
+    "tileId": 14,
+    "bgId": 0,
+    "bgType": 5
+  },
+  {
+    "id": 144,
+    "name": "Hoang mạc",
+    "tileId": 12,
+    "bgId": 11,
+    "bgType": 2
+  },
+  {
+    "id": 145,
+    "name": "Võ Đài Siêu Cấp",
+    "tileId": 4,
+    "bgId": 3,
+    "bgType": 0
+  },
+  {
+    "id": 146,
+    "name": "Hành Tinh Broly",
+    "tileId": 4,
+    "bgId": 3,
+    "bgType": 0
+  },
+  {
+    "id": 147,
+    "name": "Sa Mạc",
+    "tileId": 3,
+    "bgId": 2,
+    "bgType": 0
+  },
+  {
+    "id": 148,
+    "name": "Lâu đài Lychee",
+    "tileId": 15,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 149,
+    "name": "Thành phố Santa",
+    "tileId": 11,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 150,
+    "name": "Tranh ngọc rồng Namec",
+    "tileId": 20,
+    "bgId": 11,
+    "bgType": 2
+  },
+  {
+    "id": 151,
+    "name": "Hành tinh bóng tối",
+    "tileId": 12,
+    "bgId": 8,
+    "bgType": 48
+  },
+  {
+    "id": 152,
+    "name": "Vùng đất băng giá",
+    "tileId": 25,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 153,
+    "name": "Lãnh địa Bang Hội",
+    "tileId": 1,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 154,
+    "name": "Hành tinh Bill",
+    "tileId": 29,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 155,
+    "name": "Hành tinh ngục tù",
+    "tileId": 30,
+    "bgId": 17,
+    "bgType": 0
+  },
+  {
+    "id": 156,
+    "name": "Tây thánh địa",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 157,
+    "name": "Đông thánh địa",
+    "tileId": 19,
+    "bgId": 0,
+    "bgType": 1
+  },
+  {
+    "id": 158,
+    "name": "Bắc thánh địa",
+    "tileId": 25,
+    "bgId": 8,
+    "bgType": 5
+  },
+  {
+    "id": 159,
+    "name": "Nam thánh Địa",
+    "tileId": 25,
+    "bgId": 8,
+    "bgType": 5
+  },
+  {
+    "id": 160,
+    "name": "Khu hang động",
+    "tileId": 31,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 161,
+    "name": "Bìa rừng nguyên thủy",
+    "tileId": 31,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 162,
+    "name": "Rừng nguyên thủy",
+    "tileId": 31,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 163,
+    "name": "Làng Plant nguyên thủy",
+    "tileId": 31,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 164,
+    "name": "Ngoại thành Lama",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 165,
+    "name": "Cố đô Hoke",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 166,
+    "name": "Thành phố Pha lê",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 167,
+    "name": "Hoang tàn Maji",
+    "tileId": 27,
+    "bgId": 8,
+    "bgType": 4
+  },
+  {
+    "id": 168,
+    "name": "Thành phố Lama",
+    "tileId": 27,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 169,
+    "name": "Đồng bằng Cereal",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 170,
+    "name": "Vách núi Cereal",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 171,
+    "name": "Cao nguyên Cereal",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 172,
+    "name": "Hẻm vực Cereal",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 173,
+    "name": "Khu luyện tập Aru",
+    "tileId": 1,
+    "bgId": 0,
+    "bgType": 0
+  },
+  {
+    "id": 174,
+    "name": "Khu luyện tập Moori",
+    "tileId": 5,
+    "bgId": 0,
+    "bgType": 4
+  },
+  {
+    "id": 175,
+    "name": "Khu luyện tập Plant",
+    "tileId": 9,
+    "bgId": 8,
+    "bgType": 0
+  },
+  {
+    "id": 176,
+    "name": "Bìa rừng Sharotto",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 177,
+    "name": "Thung lũng Sharotto",
+    "tileId": 20,
+    "bgId": 0,
+    "bgType": 2
+  },
+  {
+    "id": 178,
+    "name": "Cánh rừng Aruna",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 179,
+    "name": "Rừng Arura",
+    "tileId": 21,
+    "bgId": 0,
+    "bgType": 3
+  },
+  {
+    "id": 180,
+    "name": "Thành luy",
+    "tileId": 3,
+    "bgId": 2,
+    "bgType": 0
+  },
+  {
+    "id": 181,
+    "name": "Hoang mạc Hủy diệt",
+    "tileId": 29,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 182,
+    "name": "Thung lũng Hủy diệt",
+    "tileId": 29,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 183,
+    "name": "Ngọn đồi Hủy diệt",
+    "tileId": 29,
+    "bgId": 16,
+    "bgType": 0
+  },
+  {
+    "id": 184,
+    "name": "Võ đài Siêu cấp",
+    "tileId": 13,
+    "bgId": 12,
+    "bgType": 0
+  },
+  {
+    "id": 185,
+    "name": "Thành phố hoang tàn",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  },
+  {
+    "id": 186,
+    "name": "Thị trấn khói mờ",
+    "tileId": 23,
+    "bgId": 8,
+    "bgType": 100
+  }
+]

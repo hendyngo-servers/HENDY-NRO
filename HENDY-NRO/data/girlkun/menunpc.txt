@@ -1,0 +1,105 @@
+# HENDY-NRO NPC Menu Definitions (extracted from Hendy.sql: npc_template & shop)
+# Format: npcId|npcName|head:body:leg|avatar|options
+0|Ông Gôhan|18:19:20|349|Check Task,Close
+1|Ông Paragus|24:25:26|348|Check Task,Close
+2|Ông Moori|21:22:23|347|Check Task,Close
+3|Rương đồ|74:75:265|0|Check Task,Close
+4|Đậu thần|84:51:84|0|Check Task,Close
+5|Con mèo|75:-1:-1|0|Check Task,Close
+6|Khu vực|-1:-1:-1|0|Check Task,Close
+7|Bulma|42:43:44|562|Open Shop [BUNMA(id=1), test_shop(id=14)],Close
+8|Dende|45:46:47|350|Open Shop [DENDE(id=2), beo<>deptrai(id=18)],Close
+9|Appule|3:4:5|565|Open Shop [APPULE(id=3)],Close
+10|Dr. Brief|784:785:786|7184|Check Task,Close
+11|Cargo|54:55:56|641|Check Task,Close
+12|Cui|48:49:50|639|Check Task,Close
+13|Quy Lão Kame|33:34:35|564|Check Task,Close
+14|Trưởng lão Guru|39:40:41|566|Check Task,Close
+15|King Vegeta|36:37:38|563|Check Task,Close
+16|Uron|61:62:63|728|Open Shop [URON(id=4)],Close
+17|Bò Mộng|80:81:82|1142|Check Task,Close
+18|Thần mèo Karin|89:90:91|1209|Open Shop [KARIN(id=16)],Close
+19|Thượng Đế|86:87:88|1356|Check Task,Close
+20|King Kai|98:99:100|1357|Check Task,Close
+21|Bà Hạt Mít|117:118:119|1410|Open Shop [BUA_1H(id=6), BUA_8H(id=7), BUA_1M(id=8)],Close
+22|Trọng tài|114:115:116|1411|Check Task,Close
+23|Ghi danh|120:121:122|1415|Check Task,Close
+24|Rồng Thiêng|103:104:105|0|Check Task,Close
+25|Lính canh|132:133:134|1468|Check Task,Close
+26|Độc Nhãn|144:145:146|1571|Check Task,Close
+27|Rồng Thần Namec|0:0:0|0|Check Task,Close
+28|Tiệm đồ|120:121:122|1415|Check Task,Close
+29|Black Smoke Shenron|225:226:227|2344|Check Task,Close
+30|Haze Shenron|207:208:209|2337|Check Task,Close
+31|Eis Shenron|210:211:212|2333|Check Task,Close
+32|Nuova Shenron|213:214:215|2334|Check Task,Close
+33|Rage Shenron|216:217:218|2334|Check Task,Close
+34|Oceanus Shenron|219:220:221|2338|Check Task,Close
+35|Naturon Shenron|222:223:224|2336|Check Task,Close
+36|Syn Shenron|204:205:206|2332|Check Task,Close
+37|Future Bulma|267:268:269|2752|Open Shop [BUNMA_FUTURE(id=10), BUNMA_LINHTHU(id=15)],Close
+38|Future Trunks|270:271:272|1364|Check Task,Close
+39|Santa|300:301:302|2993|Open Shop [SANTA_HEAD(id=5), SANTA(id=9), SANTA_RUBY(id=12), SANTA_EVENT(id=13), SHOP_NGU_SAC(id=17), SATAN_TV(id=23), SHOP_THOI_BAC(id=34)],Close
+40|Mabư mập|297:298:299|0|Check Task,Close
+41|Trung thu|120:121:122|1415|Open Shop [TRUNG_THU(id=33)],Close
+42|Grand Elder Guru|442:443:444|4335|Check Task,Close
+43|Old Kai|448:449:450|4389|Check Task,Close
+44|Shin|433:434:435|4390|Open Shop [SHOP_OSIN(id=31)],Close
+45|Kibito|436:437:438|4391|Check Task,Close
+46|Babidi|430:431:432|4388|Check Task,Close
+47|Giu-ma|445:446:447|4339|Check Task,Close
+48|Ngộ Không|462:463:464|4520|Check Task,Close
+49|Đường Tăng|467:468:469|4544|Check Task,Close
+50|Quả trứng|1994:1995:1996|0|Check Task,Close
+51|Dưa hấu|-1:-1:-1|0|Check Task,Close
+52|Hùng Vương|484:485:486|0|Check Task,Close
+53|Tapion|481:482:483|4668|Check Task,Close
+54|Launch|487:488:489|3049|Check Task,Close
+55|Beerus|508:509:510|5067|Open Shop [BILL(id=11)],Close
+56|Whis|505:506:507|5073|Open Shop [THIEN_SU(id=30)],Close
+57|Champa|511:512:513|0|Check Task,Close
+58|Vados|530:531:532|5074|Check Task,Close
+59|Trọng tài|533:534:535|0|Check Task,Close
+60|Goku SSJ2|101:57:66|1359|Check Task,Close
+61|Son Goku|0:523:524|516|Open Shop [SHOP_BIKIP(id=32)],Close
+62|Potage|621:622:623|5828|Check Task,Close
+63|Jaco|624:625:626|5833|Check Task,Close
+64|Daishinkan|703:704:705|6578|Check Task,Close
+65|Yarirobe|77:78:79|0|Check Task,Close
+66|Nồi bánh|766:767:768|7084|Check Task,Close
+67|Mr Popo|83:84:85|2132|Check Task,Close
+68|Panchy|787:788:789|0|Check Task,Close
+69|Thỏ Đại Ca|403:404:405|4118|Check Task,Close
+70|Bardock|1012:1013:1014|9075|Open Shop [THANH_VIEN(id=24), NGU_SAC(id=25)],Close
+71|Berry|1015:1016:1017|9076|Check Task,Close
+72|Unknown|1143:1144:1145|10477|Check Task,Close
+73|Fide|1062:1063:1064|9493|Open Shop [FILETRETRAU(id=26), FIDE(id=29)],Close
+74|Tori-Bot|1143:1144:1145|10477|Open Shop [TORI(id=27), SHOP_KHOI_DONG(id=35), QUA_KHOI_DONG(id=36)],Close
+75||-1:-1:-1|0|Open Shop [TRAIDAT(id=20)],Close
+76|Gohan Nhật Nguyệt|1381:1382:1383|21524|Open Shop [NAMEC(id=21)],Close
+77|Broly|1235:1236:1439|11719|Open Shop [XAYDA(id=22), DA_QUY(id=28)],Close
+78|Fairy Man|2097:2098:2099|17015|Check Task,Close
+79||-1:-1:-1|0|Check Task,Close
+80||-1:-1:-1|0|Check Task,Close
+81||-1:-1:-1|0|Check Task,Close
+82||-1:-1:-1|0|Check Task,Close
+83||-1:-1:-1|0|Check Task,Close
+84||-1:-1:-1|0|Check Task,Close
+85||-1:-1:-1|0|Check Task,Close
+86||-1:-1:-1|0|Check Task,Close
+87||-1:-1:-1|0|Check Task,Close
+88||-1:-1:-1|0|Check Task,Close
+89||-1:-1:-1|0|Check Task,Close
+90||-1:-1:-1|0|Check Task,Close
+91||-1:-1:-1|0|Check Task,Close
+92||-1:-1:-1|0|Check Task,Close
+93||-1:-1:-1|0|Check Task,Close
+94||-1:-1:-1|0|Check Task,Close
+95|Khỉ đầu moi|1219:193:194|2249|Open Shop [KHI(id=19)],Close
+96|Granola|2018:2019:2020|15233|Check Task,Close
+97|Quả trứng linh thú|1997:1998:1999|15072|Check Task,Close
+98|Ông già Noel|657:658:659|0|Check Task,Close
+99|Cây thông Noel|2003:2004:2005|0|Check Task,Close
+100|Vegeta|901:646:647|8208|Check Task,Close
+101|Nappa|648:649:650|6089|Check Task,Close
+102|Monaito|2021:2022:2023|15237|Check Task,Close

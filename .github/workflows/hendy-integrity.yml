@@ -1,0 +1,49 @@
+name: HENDY-NRO integrity validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'HENDY-NRO/**'
+      - 'README.md'
+      - '.github/workflows/hendy-integrity.yml'
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up JDK 17
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install Apache Ant
+        run: sudo apt-get update && sudo apt-get install -y ant
+      - name: Validate resources and release metadata
+        working-directory: HENDY-NRO
+        run: ant test
+      - name: Report full server build availability
+        shell: bash
+        run: |
+          required=(GirlkunNetwork.jar girlkundb-1.0.0.jar apache-commons-lang.jar json_simple-1.1.jar lombok.jar okhttp-3.0.0.jar okio-1.6.0.jar)
+          missing=()
+          for file in "${required[@]}"; do
+            test -f "HENDY-NRO/lib/$file" || missing+=("$file")
+          done
+          if ((${#missing[@]})); then
+            {
+              echo '### Server build not run'
+              echo 'Resource validation passed, but the full Java server build remains blocked by missing original dependencies:'
+              for file in "${missing[@]}"; do echo "- $file"; done
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            (cd HENDY-NRO && ant clean jar)
+          fi

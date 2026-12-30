@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Tân thủ"
+  },
+  {
+    "id": 2,
+    "name": "Tập sự sơ cấp"
+  },
+  {
+    "id": 3,
+    "name": "Tập sự trung cấp"
+  },
+  {
+    "id": 4,
+    "name": "Tập sự cao cấp"
+  },
+  {
+    "id": 5,
+    "name": "Tân binh"
+  },
+  {
+    "id": 6,
+    "name": "Chiến binh"
+  },
+  {
+    "id": 7,
+    "name": "Chiến binh cao cấp"
+  },
+  {
+    "id": 8,
+    "name": "Vệ binh"
+  },
+  {
+    "id": 9,
+    "name": "Vệ binh hoàng gia"
+  },
+  {
+    "id": 10,
+    "name": "Siêu %1 cấp 1"
+  },
+  {
+    "id": 11,
+    "name": "Siêu %1 cấp 2"
+  },
+  {
+    "id": 12,
+    "name": "Siêu %1 cấp 3"
+  },
+  {
+    "id": 13,
+    "name": "Siêu %1 cấp 4"
+  },
+  {
+    "id": 14,
+    "name": "Thần %1 cấp 1"
+  },
+  {
+    "id": 15,
+    "name": "Thần %1 cấp 2"
+  },
+  {
+    "id": 16,
+    "name": "Thần %1 cấp 3"
+  },
+  {
+    "id": 17,
+    "name": "Thần %1 cấp 4"
+  },
+  {
+    "id": 18,
+    "name": "Thần hủy diệt cấp 1"
+  },
+  {
+    "id": 19,
+    "name": "Thần hủy diệt cấp 2"
+  },
+  {
+    "id": 20,
+    "name": "Thần hủy diệt cấp 3"
+  },
+  {
+    "id": 21,
+    "name": "Thần hủy diệt cấp 4"
+  },
+  {
+    "id": 22,
+    "name": "Thiên sứ cấp 1"
+  }
+]

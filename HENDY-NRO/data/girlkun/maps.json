@@ -1,0 +1,53 @@
+[
+  {
+    "id": 0,
+    "name": "Aru Village",
+    "planetId": 0,
+    "zones": 15,
+    "maxPlayerPerZone": 15,
+    "waypoints": [
+      { "name": "Aru Hill", "minX": 1056, "minY": 336, "maxX": 1152, "maxY": 432, "goMap": 1, "goX": 80, "goY": 360 }
+    ],
+    "npcs": [{ "id": 0, "x": 460, "y": 432 }],
+    "mobs": []
+  },
+  {
+    "id": 1,
+    "name": "Aru Hill",
+    "planetId": 0,
+    "zones": 12,
+    "maxPlayerPerZone": 15,
+    "waypoints": [
+      { "name": "Aru Village", "minX": 0, "minY": 288, "maxX": 48, "maxY": 384, "goMap": 0, "goX": 1020, "goY": 408 }
+    ],
+    "npcs": [],
+    "mobs": [
+      { "id": 0, "hp": 100, "x": 360, "y": 360 },
+      { "id": 1, "hp": 200, "x": 620, "y": 360 }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mori Village",
+    "planetId": 1,
+    "zones": 15,
+    "maxPlayerPerZone": 15,
+    "waypoints": [
+      { "name": "Mori Hill", "minX": 1080, "minY": 336, "maxX": 1152, "maxY": 432, "goMap": 8, "goX": 80, "goY": 360 }
+    ],
+    "npcs": [{ "id": 1, "x": 420, "y": 432 }],
+    "mobs": []
+  },
+  {
+    "id": 14,
+    "name": "Kakarot Village",
+    "planetId": 2,
+    "zones": 15,
+    "maxPlayerPerZone": 15,
+    "waypoints": [
+      { "name": "Kakarot Hill", "minX": 1080, "minY": 336, "maxX": 1152, "maxY": 432, "goMap": 15, "goX": 80, "goY": 360 }
+    ],
+    "npcs": [{ "id": 2, "x": 440, "y": 432 }],
+    "mobs": []
+  }
+]

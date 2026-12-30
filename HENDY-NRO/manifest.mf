@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: com.girlkun.server.ServerManager
+Implementation-Title: HENDY-NRO Game Server
+Implementation-Version: 1.0.1
+Built-By: HENDY-NRO
