@@ -3,6 +3,7 @@ package com.girlkun.server;
 import com.girlkun.database.GirlkunDB;
 
 import java.net.ServerSocket;
+import java.awt.GraphicsEnvironment;
 
 import com.girlkun.jdbc.daos.HistoryTransactionDAO;
 import com.girlkun.models.boss.BossManager;
@@ -49,16 +50,24 @@ public class ServerManager {
     public static long delaylogin;
 
     public void init() {
+        // Loading Manager performs the database and game-template preflight.
+        // Do not reset every account's login timestamps during ordinary startup.
         Manager.gI();
-        try {
-            if (Manager.LOCAL) {
-                return;
+
+        if (Boolean.parseBoolean(System.getenv("HENDY_RESET_LOGIN_STATE_ON_START"))) {
+            try {
+                GirlkunDB.executeUpdate("update account set last_time_login = '2000-01-01', "
+                        + "last_time_logout = '2001-01-01'");
+                Logger.warning("[HENDY-NRO] Explicit account login-state reset completed.\n");
+            } catch (Exception e) {
+                throw new IllegalStateException("Cannot reset account login state", e);
             }
-            GirlkunDB.executeUpdate("update account set last_time_login = '2000-01-01', "
-                    + "last_time_logout = '2001-01-01'");
-        } catch (Exception e) {
         }
-        HistoryTransactionDAO.deleteHistory();
+
+        if (Boolean.parseBoolean(System.getenv("HENDY_ENABLE_HISTORY_CLEANUP"))) {
+            HistoryTransactionDAO.deleteHistory();
+            Logger.warning("[HENDY-NRO] Explicit history cleanup completed.\n");
+        }
     }
 
     public static ServerManager gI() {
@@ -72,7 +81,11 @@ public class ServerManager {
     public static void main(String[] args) {
         timeStart = TimeUtil.getTimeNow("dd/MM/yyyy HH:mm:ss");
         ServerManager.gI().run();
-        JFramePanel.main(args);
+        if (!GraphicsEnvironment.isHeadless()) {
+            JFramePanel.main(args);
+        } else {
+            System.out.println("[HENDY-NRO] Headless mode: desktop admin panel is disabled.");
+        }
     }
 
     public void run() {
@@ -195,6 +208,17 @@ public class ServerManager {
     }
 
     private void activeServerSocket() {
+        try {
+            this.act();
+            Logger.success("[HENDY-NRO] TCP game server started on port " + PORT + "\n");
+        } catch (Exception e) {
+            Logger.logException(ServerManager.class, e, "Không thể mở TCP game server trên cổng " + PORT);
+            throw new IllegalStateException("HENDY-NRO TCP listener failed to start on port " + PORT, e);
+        }
+    }
+
+    /* Legacy socket implementation retained below for source-history context. */
+    private void activeServerSocketLegacy() {
         if (true) {
             try {
                 this.act();
