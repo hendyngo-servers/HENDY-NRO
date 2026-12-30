@@ -1,24 +1,33 @@
-# External Java libraries
+# Java dependencies for NROHENDY
 
-The current source snapshot does not include the dependency binaries below. The exact filenames are referenced by `nbproject/project.properties`. Place authorized copies in this directory before running `ant jar`.
+Ant/NetBeans uses the eight JAR names below. The matching user-provided binary files are included in the prepared NROHENDY 1.0.2 build package; they are not committed to this public repository until their redistribution terms are confirmed.
 
-| Required file | Role / source evidence |
-|---|---|
-| `GirlkunNetwork.jar` | Original Girlkun network/session/message interfaces imported by the server source |
-| `girlkundb-1.0.0.jar` | Original Girlkun database/result-set layer imported by the server source |
-| `apache-commons-lang.jar` | Apache Commons Lang dependency declared by the NetBeans project |
-| `json_simple-1.1.jar` | JSON.simple dependency declared by the NetBeans project and used by the Java source |
-| `lombok.jar` | Lombok annotation processor declared by the NetBeans project |
-| `okhttp-3.0.0.jar` | OkHttp dependency declared by the NetBeans project |
-| `okio-1.6.0.jar` | Okio dependency declared by the NetBeans project |
+| JAR | Source | Role |
+|---|---|---|
+| `GirlkunNetwork.jar` | user-provided `lib.zip` | Girlkun transport/session/message APIs |
+| `girlkundb-1.0.0.jar` | user-provided `lib.zip` | GirlkunDB, Hikari pool and bundled `com.mysql.jdbc.Driver` |
+| `apache-commons-lang.jar` | user-provided `lib.zip` | Commons Lang compatibility |
+| `json_simple-1.1.jar` | user-provided `lib.zip` | JSON.simple |
+| `lombok.jar` | `gameplayopen.zip`, version 1.18.48 | Annotation processing; selected because the 1.18.24 JAR fails with JDK 21 javac |
+| `okhttp-3.0.0.jar` | user-provided `lib.zip` | HTTP client |
+| `okio-1.6.0.jar` | `gameplayopen.zip` | OkHttp I/O dependency |
+| `rxjava-3.1.6.jar` | user-provided `lib.zip` | RxJava 3 API imported by source |
 
-The repository does not contain these seven `lib/` JARs. The only tracked JAR is `legacy/Arriety_HENDY.jar`, which has now been inspected as a ZIP/JAR archive:
+## SHA-256
 
-- File size: 3,172,607 bytes; 553 archive entries, including 473 `.class` files.
-- All inspected class files have major version 61 (Java 17 bytecode). The manifest says it was created by BellSoft JDK `21.0.13.1+5-LTS`; the build JDK is not the same thing as the class-file target.
-- Its manifest `Class-Path` names the same seven external JARs listed above. They are referenced, not embedded; the archive is not a self-contained/fat JAR.
-- Compiled classes reference `com.girlkun.network.*`, `org.apache.commons.lang.*` (Commons Lang 2 namespace), and `org.json.simple.*`. The exact binary versions and licenses still need verification against the original project files.
+```text
+GirlkunNetwork.jar       90925c183ce5785694fd9b4ed2f81c3a152b6e537ccaf63a54f4c0bc028599dd
+girlkundb-1.0.0.jar      4ddf1ae3d2996c9193a5d6819c025f10f421e8f3d16512dd75dd95b859befdf3
+apache-commons-lang.jar  50f11b09f877c294d56f24463f47d28f929cf5044f648661c0f0cfbae9a2f49c
+json_simple-1.1.jar      2b7fa80c32442bfa6fdd445a5d11406e265391324f4eb8c2d2a52161af76f681
+lombok.jar (1.18.48)    85477a4655ebb2c074a9099cfb749be454449fee564d4282610df1b85f7c508b
+okhttp-3.0.0.jar         8f25394193dffd55b11d70eede78086afef736174ccdf74a1e3f6f51b1a2e4aa
+okio-1.6.0.jar           114bdc1f47338a68bcbc95abf2f5cdc72beeec91812f2fcd7b521c1937876266
+rxjava-3.1.6.jar         34682bd3ec6f043c5defb589a2d18113ba3e2d2372dd401744f8e4815c1db638
+```
 
-Do not rename this compiled server JAR to one of the dependency filenames. Keep `GirlkunNetwork.jar` and `girlkundb-1.0.0.jar` from the original project or another authorized source; do not replace these custom libraries with guessed alternatives. Although OkHttp/Okio are declared in the manifest, retain them until a full source build proves they are unused.
+Do not rename `legacy/Arriety_HENDY.jar` and pretend it is one of these dependencies. Confirm license and redistribution permission before publishing proprietary Girlkun libraries.
 
-For public or production distribution, verify the exact artifact versions, source, license, and integrity hashes before adding binaries. Keep proprietary Girlkun libraries from the original project owner or another authorized source. Never commit production credentials or private signing material.
+## MySQL config
+
+The bundled GirlkunDB library reads only `data/config/girlkundb.properties`, using `girlkun.database.*` keys. It does not read the unrelated `db.*` sample keys from `server.properties`. Create the local secret-bearing config with `scripts/setup-db-config.ps1`; this file is ignored by Git.
