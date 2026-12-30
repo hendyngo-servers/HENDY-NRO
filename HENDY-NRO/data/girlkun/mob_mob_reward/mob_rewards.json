@@ -1,0 +1,2504 @@
+[
+  {
+    "mobId": 0,
+    "mobName": "Mộc nhân",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 1,
+    "mobName": "Khủng long",
+    "goldDrop": {
+      "min": 400,
+      "max": 1000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 2,
+    "mobName": "Lợn lòi",
+    "goldDrop": {
+      "min": 400,
+      "max": 1000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 3,
+    "mobName": "Quỷ đất",
+    "goldDrop": {
+      "min": 400,
+      "max": 1000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 4,
+    "mobName": "Khủng long mẹ",
+    "goldDrop": {
+      "min": 1000,
+      "max": 2500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 5,
+    "mobName": "Lợn lòi mẹ",
+    "goldDrop": {
+      "min": 1000,
+      "max": 2500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 6,
+    "mobName": "Quỷ đất mẹ",
+    "goldDrop": {
+      "min": 1000,
+      "max": 2500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 7,
+    "mobName": "Thằn lằn bay",
+    "goldDrop": {
+      "min": 1200,
+      "max": 3000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 8,
+    "mobName": "Phi long",
+    "goldDrop": {
+      "min": 1200,
+      "max": 3000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 9,
+    "mobName": "Quỷ bay",
+    "goldDrop": {
+      "min": 1200,
+      "max": 3000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 10,
+    "mobName": "Thằn lằn mẹ",
+    "goldDrop": {
+      "min": 2000,
+      "max": 5000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 11,
+    "mobName": "Phi long mẹ",
+    "goldDrop": {
+      "min": 2000,
+      "max": 5000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 12,
+    "mobName": "Quỷ bay mẹ",
+    "goldDrop": {
+      "min": 2000,
+      "max": 5000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 13,
+    "mobName": "Ốc mượn hồn",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 14,
+    "mobName": "Ốc sên",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 15,
+    "mobName": "Heo Xayda mẹ",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 16,
+    "mobName": "Heo rừng",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 17,
+    "mobName": "Heo da xanh",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 18,
+    "mobName": "Heo Xayda",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 19,
+    "mobName": "Heo rừng mẹ",
+    "goldDrop": {
+      "min": 24000,
+      "max": 60000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 20,
+    "mobName": "Heo xanh mẹ",
+    "goldDrop": {
+      "min": 24000,
+      "max": 60000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 21,
+    "mobName": "Alien",
+    "goldDrop": {
+      "min": 24000,
+      "max": 60000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 22,
+    "mobName": "Bulon",
+    "goldDrop": {
+      "min": 12000,
+      "max": 30000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 23,
+    "mobName": "Ukulele",
+    "goldDrop": {
+      "min": 12000,
+      "max": 30000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 24,
+    "mobName": "Quỷ mập",
+    "goldDrop": {
+      "min": 12000,
+      "max": 30000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      }
+    ]
+  },
+  {
+    "mobId": 25,
+    "mobName": "Tambourine",
+    "goldDrop": {
+      "min": 40000,
+      "max": 100000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 26,
+    "mobName": "Drum",
+    "goldDrop": {
+      "min": 40000,
+      "max": 100000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 27,
+    "mobName": "Akkuman",
+    "goldDrop": {
+      "min": 40000,
+      "max": 100000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 28,
+    "mobName": "Thằn lằn bay 2",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 29,
+    "mobName": "Phi long 2",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 30,
+    "mobName": "Quỷ bay 2",
+    "goldDrop": {
+      "min": 3000,
+      "max": 7500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 31,
+    "mobName": "Không tặc",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 32,
+    "mobName": "Quỷ đầu to",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 33,
+    "mobName": "Quỷ địa ngục",
+    "goldDrop": {
+      "min": 6000,
+      "max": 15000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      }
+    ]
+  },
+  {
+    "mobId": 34,
+    "mobName": "Lính độc nhãn",
+    "goldDrop": {
+      "min": 60000,
+      "max": 150000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 35,
+    "mobName": "Lính độc nhãn",
+    "goldDrop": {
+      "min": 60000,
+      "max": 150000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 36,
+    "mobName": "Sói xám",
+    "goldDrop": {
+      "min": 60000,
+      "max": 150000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 37,
+    "mobName": "Robot bay",
+    "goldDrop": {
+      "min": 60000,
+      "max": 150000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 38,
+    "mobName": "Robot thép",
+    "goldDrop": {
+      "min": 60000,
+      "max": 150000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 39,
+    "mobName": "Nappa",
+    "goldDrop": {
+      "min": 80000,
+      "max": 200000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 40,
+    "mobName": "Soldier",
+    "goldDrop": {
+      "min": 100000,
+      "max": 250000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 41,
+    "mobName": "Appule",
+    "goldDrop": {
+      "min": 120000,
+      "max": 300000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 42,
+    "mobName": "Raspberry",
+    "goldDrop": {
+      "min": 140000,
+      "max": 350000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 43,
+    "mobName": "Thằn lằn xanh",
+    "goldDrop": {
+      "min": 160000,
+      "max": 400000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 44,
+    "mobName": "Quỷ đầu nhọn",
+    "goldDrop": {
+      "min": 180000,
+      "max": 450000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 45,
+    "mobName": "Quỷ đầu vàng",
+    "goldDrop": {
+      "min": 200000,
+      "max": 500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 46,
+    "mobName": "Quỷ da tím",
+    "goldDrop": {
+      "min": 220000,
+      "max": 550000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 47,
+    "mobName": "Quỷ già",
+    "goldDrop": {
+      "min": 240000,
+      "max": 600000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 48,
+    "mobName": "Cá sấu",
+    "goldDrop": {
+      "min": 260000,
+      "max": 650000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 49,
+    "mobName": "Dơi da xanh",
+    "goldDrop": {
+      "min": 280000,
+      "max": 700000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 50,
+    "mobName": "Quỷ chim",
+    "goldDrop": {
+      "min": 360000,
+      "max": 900000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 51,
+    "mobName": "Lính đầu trọc",
+    "goldDrop": {
+      "min": 300000,
+      "max": 750000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 52,
+    "mobName": "Lính tai dài",
+    "goldDrop": {
+      "min": 320000,
+      "max": 800000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 53,
+    "mobName": "Lính vũ trụ",
+    "goldDrop": {
+      "min": 340000,
+      "max": 850000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 54,
+    "mobName": "Khỉ lông đen",
+    "goldDrop": {
+      "min": 600000,
+      "max": 1500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 55,
+    "mobName": "Khỉ giáp sắt",
+    "goldDrop": {
+      "min": 700000,
+      "max": 1750000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 56,
+    "mobName": "Khỉ lông đỏ",
+    "goldDrop": {
+      "min": 800000,
+      "max": 2000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 57,
+    "mobName": "Khỉ lông vàng",
+    "goldDrop": {
+      "min": 900000,
+      "max": 2250000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 58,
+    "mobName": "Xên con cấp 1",
+    "goldDrop": {
+      "min": 400000,
+      "max": 1000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 59,
+    "mobName": "Xên con cấp 2",
+    "goldDrop": {
+      "min": 500000,
+      "max": 1250000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 60,
+    "mobName": "Xên con cấp 3",
+    "goldDrop": {
+      "min": 600000,
+      "max": 1500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 61,
+    "mobName": "Xên con cấp  4",
+    "goldDrop": {
+      "min": 700000,
+      "max": 1750000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 62,
+    "mobName": "Xên con cấp  5",
+    "goldDrop": {
+      "min": 800000,
+      "max": 2000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 63,
+    "mobName": "Xên con cấp  6",
+    "goldDrop": {
+      "min": 900000,
+      "max": 2250000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 64,
+    "mobName": "Xên con cấp  7",
+    "goldDrop": {
+      "min": 1000000,
+      "max": 2500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 65,
+    "mobName": "Xên con cấp  8",
+    "goldDrop": {
+      "min": 1100000,
+      "max": 2750000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 66,
+    "mobName": "Tai tím",
+    "goldDrop": {
+      "min": 700000,
+      "max": 1750000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 67,
+    "mobName": "Abo",
+    "goldDrop": {
+      "min": 800000,
+      "max": 2000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 68,
+    "mobName": "Kado",
+    "goldDrop": {
+      "min": 900000,
+      "max": 2250000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 69,
+    "mobName": "Da xanh",
+    "goldDrop": {
+      "min": 1000000,
+      "max": 2500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 70,
+    "mobName": "Hirudegarn",
+    "goldDrop": {
+      "min": 80000000,
+      "max": 200000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 71,
+    "mobName": "Vua Bạch Tuộc",
+    "goldDrop": {
+      "min": 3000000,
+      "max": 7500000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 72,
+    "mobName": "Rôbốt bảo vệ",
+    "goldDrop": {
+      "min": 2000000,
+      "max": 5000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 73,
+    "mobName": "Kawazu",
+    "goldDrop": {
+      "min": 1000,
+      "max": 2500,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 74,
+    "mobName": "Kinkarn",
+    "goldDrop": {
+      "min": 1100,
+      "max": 2750,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 75,
+    "mobName": "Arbee",
+    "goldDrop": {
+      "min": 1200,
+      "max": 3000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 76,
+    "mobName": "Cỗ máy hủy diệt",
+    "goldDrop": {
+      "min": 1600,
+      "max": 4000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 77,
+    "mobName": "Gấu tướng cướp",
+    "goldDrop": {
+      "min": 100000000,
+      "max": 250000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 78,
+    "mobName": "Khỉ lông xanh",
+    "goldDrop": {
+      "min": 4000000,
+      "max": 10000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 79,
+    "mobName": "Taburine Đỏ",
+    "goldDrop": {
+      "min": 6000000,
+      "max": 15000000,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      },
+      {
+        "itemId": 220,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 8
+      },
+      {
+        "itemId": 457,
+        "minQty": 1,
+        "maxQty": 2,
+        "chancePercent": 4
+      },
+      {
+        "itemId": 16,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 2
+      }
+    ]
+  },
+  {
+    "mobId": 80,
+    "mobName": "Cabira",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 81,
+    "mobName": "Tobi",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 82,
+    "mobName": "Trụ Invis",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 83,
+    "mobName": "",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 84,
+    "mobName": "",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 85,
+    "mobName": "",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 86,
+    "mobName": "",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 87,
+    "mobName": "",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 88,
+    "mobName": "Quỷ đỏ",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  },
+  {
+    "mobId": 89,
+    "mobName": "Quỷ xanh",
+    "goldDrop": {
+      "min": 50,
+      "max": 150,
+      "chancePercent": 60
+    },
+    "items": [
+      {
+        "itemId": 13,
+        "minQty": 1,
+        "maxQty": 1,
+        "chancePercent": 18
+      }
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "welcome",
+    "title": "Giftcode Tan Thu",
+    "enabled": true,
+    "giftcodes": [
+      "tanthu",
+      "ngocrong",
+      "nromilkv2"
+    ]
+  },
+  {
+    "id": "exp_boost",
+    "title": "Cuoi tuan x2 tiem nang",
+    "enabled": false,
+    "multiplier": 2
+  }
+]

@@ -1,0 +1,27 @@
+# Compiled output
+build/classes/
+build/empty/
+build/generated-sources/
+out/production/
+dist/*.jar
+*.class
+
+# Logs & temporary files
+log/*.log
+log/*.txt
+*.tmp
+*.swp
+
+# Local IDE overrides
+nbproject/private/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+
+# Environment / local database secrets
+.env
+config/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db

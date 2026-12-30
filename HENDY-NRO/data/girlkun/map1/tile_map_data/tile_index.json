@@ -1,0 +1,302 @@
+[
+  {
+    "id": 0,
+    "name": "Làng Aru",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 1,
+    "name": "Đồi hoa cúc",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 2,
+    "name": "Thung lũng tre",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 3,
+    "name": "Rừng nấm",
+    "tileId": 2,
+    "bgId": 1
+  },
+  {
+    "id": 4,
+    "name": "Rừng xương",
+    "tileId": 2,
+    "bgId": 1
+  },
+  {
+    "id": 5,
+    "name": "Đảo Kamê",
+    "tileId": 3,
+    "bgId": 2
+  },
+  {
+    "id": 6,
+    "name": "Đông Karin",
+    "tileId": 4,
+    "bgId": 3
+  },
+  {
+    "id": 7,
+    "name": "Làng Mori",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 8,
+    "name": "Đồi nấm tím",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 9,
+    "name": "Thị trấn Moori",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 10,
+    "name": "Thung lũng Namếc",
+    "tileId": 6,
+    "bgId": 5
+  },
+  {
+    "id": 11,
+    "name": "Thung lũng Maima",
+    "tileId": 7,
+    "bgId": 6
+  },
+  {
+    "id": 12,
+    "name": "Vực maima",
+    "tileId": 7,
+    "bgId": 6
+  },
+  {
+    "id": 13,
+    "name": "Đảo Guru",
+    "tileId": 8,
+    "bgId": 7
+  },
+  {
+    "id": 14,
+    "name": "Làng Kakarot",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 15,
+    "name": "Đồi hoang",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 16,
+    "name": "Làng Plant",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 17,
+    "name": "Rừng nguyên sinh",
+    "tileId": 10,
+    "bgId": 9
+  },
+  {
+    "id": 18,
+    "name": "Rừng thông Xayda",
+    "tileId": 10,
+    "bgId": 9
+  },
+  {
+    "id": 19,
+    "name": "Thành phố Vegeta",
+    "tileId": 11,
+    "bgId": 10
+  },
+  {
+    "id": 20,
+    "name": "Vách núi đen",
+    "tileId": 12,
+    "bgId": 11
+  },
+  {
+    "id": 21,
+    "name": "Nhà Gôhan",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 22,
+    "name": "Nhà Moori",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 23,
+    "name": "Nhà Broly",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 24,
+    "name": "Trạm tàu Trái Đất",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 25,
+    "name": "Trạm tàu Namếc",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 26,
+    "name": "Trạm tàu Xayda",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 27,
+    "name": "Rừng Bamboo",
+    "tileId": 2,
+    "bgId": 1
+  },
+  {
+    "id": 28,
+    "name": "Rừng dương xỉ",
+    "tileId": 2,
+    "bgId": 1
+  },
+  {
+    "id": 29,
+    "name": "Nam Kamê",
+    "tileId": 3,
+    "bgId": 2
+  },
+  {
+    "id": 30,
+    "name": "Đảo Bulông",
+    "tileId": 3,
+    "bgId": 2
+  },
+  {
+    "id": 31,
+    "name": "Núi hoa vàng",
+    "tileId": 7,
+    "bgId": 6
+  },
+  {
+    "id": 32,
+    "name": "Núi hoa tím",
+    "tileId": 7,
+    "bgId": 6
+  },
+  {
+    "id": 33,
+    "name": "Nam Guru",
+    "tileId": 8,
+    "bgId": 7
+  },
+  {
+    "id": 34,
+    "name": "Đông Nam Guru",
+    "tileId": 8,
+    "bgId": 7
+  },
+  {
+    "id": 35,
+    "name": "Rừng cọ",
+    "tileId": 10,
+    "bgId": 9
+  },
+  {
+    "id": 36,
+    "name": "Rừng đá Xayda",
+    "tileId": 10,
+    "bgId": 9
+  },
+  {
+    "id": 37,
+    "name": "Thung lũng đen",
+    "tileId": 12,
+    "bgId": 11
+  },
+  {
+    "id": 38,
+    "name": "Bờ vực đen",
+    "tileId": 12,
+    "bgId": 11
+  },
+  {
+    "id": 39,
+    "name": "Vách núi Aru",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 40,
+    "name": "Vách núi Moori",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 41,
+    "name": "Vực Plant",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 42,
+    "name": "Vách núi Aru",
+    "tileId": 1,
+    "bgId": 0
+  },
+  {
+    "id": 43,
+    "name": "Vách núi Moori",
+    "tileId": 5,
+    "bgId": 0
+  },
+  {
+    "id": 44,
+    "name": "Vách núi Kakarot",
+    "tileId": 9,
+    "bgId": 8
+  },
+  {
+    "id": 45,
+    "name": "Thần điện",
+    "tileId": 13,
+    "bgId": 12
+  },
+  {
+    "id": 46,
+    "name": "Tháp Karin",
+    "tileId": 13,
+    "bgId": 12
+  },
+  {
+    "id": 47,
+    "name": "Rừng Karin",
+    "tileId": 4,
+    "bgId": 3
+  },
+  {
+    "id": 48,
+    "name": "Hành tinh Kaio",
+    "tileId": 13,
+    "bgId": 12
+  },
+  {
+    "id": 49,
+    "name": "Phòng tập thời gian",
+    "tileId": 14,
+    "bgId": 13
+  }
+]

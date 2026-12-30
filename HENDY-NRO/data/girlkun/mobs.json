@@ -1,0 +1,6 @@
+[
+  { "id": 0, "name": "Training Dummy", "type": 0, "hp": 100, "dame": 1, "rangeMove": 0, "speed": 0, "percentPotential": 12 },
+  { "id": 1, "name": "Terracotta Slime", "type": 1, "hp": 200, "dame": 12, "rangeMove": 60, "speed": 1, "percentPotential": 15 },
+  { "id": 2, "name": "Forest Boar", "type": 1, "hp": 500, "dame": 25, "rangeMove": 80, "speed": 2, "percentPotential": 22 },
+  { "id": 3, "name": "Ridge Hawk", "type": 2, "hp": 1200, "dame": 48, "rangeMove": 120, "speed": 3, "percentPotential": 30 }
+]

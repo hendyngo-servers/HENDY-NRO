@@ -1,0 +1,632 @@
+[
+  {
+    "id": 0,
+    "name": "Mộc nhân",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 1
+  },
+  {
+    "id": 1,
+    "name": "Khủng long",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 2,
+    "name": "Lợn lòi",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 3,
+    "name": "Quỷ đất",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 4,
+    "name": "Khủng long mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 5,
+    "name": "Lợn lòi mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 6,
+    "name": "Quỷ đất mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 7,
+    "name": "Thằn lằn bay",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 8,
+    "name": "Phi long",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 9,
+    "name": "Quỷ bay",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 10,
+    "name": "Thằn lằn mẹ",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 11,
+    "name": "Phi long mẹ",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 12,
+    "name": "Quỷ bay mẹ",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 13,
+    "name": "Ốc mượn hồn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 14,
+    "name": "Ốc sên",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 15,
+    "name": "Heo Xayda mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 16,
+    "name": "Heo rừng",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 17,
+    "name": "Heo da xanh",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 18,
+    "name": "Heo Xayda",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 19,
+    "name": "Heo rừng mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 20,
+    "name": "Heo xanh mẹ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 21,
+    "name": "Alien",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 22,
+    "name": "Bulon",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 23,
+    "name": "Ukulele",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 24,
+    "name": "Quỷ mập",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 25,
+    "name": "Tambourine",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 26,
+    "name": "Drum",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 27,
+    "name": "Akkuman",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 28,
+    "name": "Thằn lằn bay 2",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 29,
+    "name": "Phi long 2",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 30,
+    "name": "Quỷ bay 2",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 31,
+    "name": "Không tặc",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 32,
+    "name": "Quỷ đầu to",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 33,
+    "name": "Quỷ địa ngục",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 34,
+    "name": "Lính độc nhãn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 35,
+    "name": "Lính độc nhãn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 36,
+    "name": "Sói xám",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 37,
+    "name": "Robot bay",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 38,
+    "name": "Robot thép",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 39,
+    "name": "Nappa",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 40,
+    "name": "Soldier",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 41,
+    "name": "Appule",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 42,
+    "name": "Raspberry",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 43,
+    "name": "Thằn lằn xanh",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 44,
+    "name": "Quỷ đầu nhọn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 45,
+    "name": "Quỷ đầu vàng",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 46,
+    "name": "Quỷ da tím",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 47,
+    "name": "Quỷ già",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 48,
+    "name": "Cá sấu",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 49,
+    "name": "Dơi da xanh",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 50,
+    "name": "Quỷ chim",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 51,
+    "name": "Lính đầu trọc",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 52,
+    "name": "Lính tai dài",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 53,
+    "name": "Lính vũ trụ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 54,
+    "name": "Khỉ lông đen",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 55,
+    "name": "Khỉ giáp sắt",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 56,
+    "name": "Khỉ lông đỏ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 57,
+    "name": "Khỉ lông vàng",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 58,
+    "name": "Xên con cấp 1",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 59,
+    "name": "Xên con cấp 2",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 60,
+    "name": "Xên con cấp 3",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 61,
+    "name": "Xên con cấp  4",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 62,
+    "name": "Xên con cấp  5",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 63,
+    "name": "Xên con cấp  6",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 64,
+    "name": "Xên con cấp  7",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 65,
+    "name": "Xên con cấp  8",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 66,
+    "name": "Tai tím",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 67,
+    "name": "Abo",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 68,
+    "name": "Kado",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 69,
+    "name": "Da xanh",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 70,
+    "name": "Hirudegarn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 71,
+    "name": "Vua Bạch Tuộc",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 72,
+    "name": "Rôbốt bảo vệ",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 1
+  },
+  {
+    "id": 73,
+    "name": "Kawazu",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 74,
+    "name": "Kinkarn",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 75,
+    "name": "Arbee",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 76,
+    "name": "Cỗ máy hủy diệt",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 1
+  },
+  {
+    "id": 77,
+    "name": "Gấu tướng cướp",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 78,
+    "name": "Khỉ lông xanh",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 79,
+    "name": "Taburine Đỏ",
+    "type": 4,
+    "rangeMove": 33,
+    "speed": 3
+  },
+  {
+    "id": 80,
+    "name": "Cabira",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 81,
+    "name": "Tobi",
+    "type": 1,
+    "rangeMove": 33,
+    "speed": 2
+  },
+  {
+    "id": 82,
+    "name": "Trụ Invis",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 1
+  },
+  {
+    "id": 83,
+    "name": "",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 0
+  },
+  {
+    "id": 84,
+    "name": "",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 0
+  },
+  {
+    "id": 85,
+    "name": "",
+    "type": 0,
+    "rangeMove": 0,
+    "speed": 0
+  },
+  {
+    "id": 86,
+    "name": "",
+    "type": 1,
+    "rangeMove": 0,
+    "speed": 0
+  },
+  {
+    "id": 87,
+    "name": "",
+    "type": 4,
+    "rangeMove": 0,
+    "speed": 0
+  },
+  {
+    "id": 88,
+    "name": "Quỷ đỏ",
+    "type": 1,
+    "rangeMove": 0,
+    "speed": 3
+  },
+  {
+    "id": 89,
+    "name": "Quỷ xanh",
+    "type": 1,
+    "rangeMove": 0,
+    "speed": 3
+  }
+]

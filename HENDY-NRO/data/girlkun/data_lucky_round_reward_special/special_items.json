@@ -1,0 +1,36 @@
+{
+  "pool": "special",
+  "guaranteedRareAfter": 50,
+  "entries": [
+    {
+      "itemId": 457,
+      "quantity": 10,
+      "weight": 30
+    },
+    {
+      "itemId": 14,
+      "quantity": 1,
+      "weight": 20
+    },
+    {
+      "itemId": 15,
+      "quantity": 1,
+      "weight": 20
+    },
+    {
+      "itemId": 16,
+      "quantity": 1,
+      "weight": 15
+    },
+    {
+      "itemId": 380,
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "itemId": 1401,
+      "quantity": 5,
+      "weight": 5
+    }
+  ]
+}

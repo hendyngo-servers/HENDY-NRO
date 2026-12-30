@@ -1,0 +1,7 @@
+# format: itemTempId|minQty|maxQty|weight|note
+13|1|5|40|Dau than cap 1
+457|1|3|20|Thoi vang
+220|1|2|15|Da nang cap luc bao
+221|1|2|12|Da nang cap saphia
+222|1|2|10|Da nang cap ruby
+14|1|1|3|Ngoc rong 1 sao

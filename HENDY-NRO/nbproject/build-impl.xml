@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="HENDY-NRO-impl" default="default" basedir="..">
+    <description>NetBeans implementation helper delegating to project build.xml.</description>
+    <target name="default" depends="jar"/>
+    <target name="compile">
+        <ant antfile="build.xml" target="compile"/>
+    </target>
+    <target name="jar">
+        <ant antfile="build.xml" target="jar"/>
+    </target>
+    <target name="clean">
+        <ant antfile="build.xml" target="clean"/>
+    </target>
+    <target name="test">
+        <ant antfile="build.xml" target="test"/>
+    </target>
+</project>

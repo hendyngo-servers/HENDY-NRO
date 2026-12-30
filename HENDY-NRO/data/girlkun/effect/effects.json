@@ -1,0 +1,10 @@
+{
+  "note": "Place effect sprite PNG sheets under x1/ x2/ x3/ x4/ matching effect IDs.",
+  "registeredIds": [
+    1,
+    2,
+    3,
+    10,
+    20
+  ]
+}

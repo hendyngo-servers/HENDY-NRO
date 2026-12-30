@@ -1,0 +1,90 @@
+0|Mộc nhân|type=0|hp=1|dame%=5|tn%=20
+1|Khủng long|type=1|hp=200|dame%=5|tn%=20
+2|Lợn lòi|type=1|hp=200|dame%=5|tn%=20
+3|Quỷ đất|type=1|hp=200|dame%=5|tn%=20
+4|Khủng long mẹ|type=1|hp=500|dame%=5|tn%=20
+5|Lợn lòi mẹ|type=1|hp=500|dame%=5|tn%=20
+6|Quỷ đất mẹ|type=1|hp=500|dame%=5|tn%=20
+7|Thằn lằn bay|type=4|hp=600|dame%=5|tn%=20
+8|Phi long|type=4|hp=600|dame%=5|tn%=20
+9|Quỷ bay|type=4|hp=600|dame%=5|tn%=20
+10|Thằn lằn mẹ|type=4|hp=1000|dame%=5|tn%=20
+11|Phi long mẹ|type=4|hp=1000|dame%=5|tn%=20
+12|Quỷ bay mẹ|type=4|hp=1000|dame%=5|tn%=20
+13|Ốc mượn hồn|type=1|hp=3000|dame%=5|tn%=20
+14|Ốc sên|type=1|hp=3000|dame%=5|tn%=20
+15|Heo Xayda mẹ|type=1|hp=3000|dame%=5|tn%=20
+16|Heo rừng|type=1|hp=1500|dame%=5|tn%=20
+17|Heo da xanh|type=1|hp=1500|dame%=5|tn%=20
+18|Heo Xayda|type=1|hp=1500|dame%=5|tn%=20
+19|Heo rừng mẹ|type=1|hp=12000|dame%=5|tn%=20
+20|Heo xanh mẹ|type=1|hp=12000|dame%=5|tn%=20
+21|Alien|type=4|hp=12000|dame%=5|tn%=20
+22|Bulon|type=1|hp=6000|dame%=5|tn%=20
+23|Ukulele|type=1|hp=6000|dame%=5|tn%=20
+24|Quỷ mập|type=1|hp=6000|dame%=5|tn%=20
+25|Tambourine|type=4|hp=20000|dame%=5|tn%=20
+26|Drum|type=1|hp=20000|dame%=5|tn%=20
+27|Akkuman|type=1|hp=20000|dame%=5|tn%=20
+28|Thằn lằn bay 2|type=4|hp=1500|dame%=5|tn%=20
+29|Phi long 2|type=4|hp=1500|dame%=5|tn%=20
+30|Quỷ bay 2|type=4|hp=1500|dame%=5|tn%=20
+31|Không tặc|type=4|hp=3000|dame%=5|tn%=20
+32|Quỷ đầu to|type=4|hp=3000|dame%=5|tn%=20
+33|Quỷ địa ngục|type=4|hp=3000|dame%=5|tn%=20
+34|Lính độc nhãn|type=1|hp=30000|dame%=5|tn%=20
+35|Lính độc nhãn|type=1|hp=30000|dame%=5|tn%=20
+36|Sói xám|type=1|hp=30000|dame%=5|tn%=20
+37|Robot bay|type=4|hp=30000|dame%=5|tn%=20
+38|Robot thép|type=1|hp=30000|dame%=5|tn%=20
+39|Nappa|type=1|hp=40000|dame%=5|tn%=20
+40|Soldier|type=1|hp=50000|dame%=5|tn%=20
+41|Appule|type=1|hp=60000|dame%=5|tn%=20
+42|Raspberry|type=1|hp=70000|dame%=5|tn%=20
+43|Thằn lằn xanh|type=4|hp=80000|dame%=5|tn%=20
+44|Quỷ đầu nhọn|type=1|hp=90000|dame%=5|tn%=20
+45|Quỷ đầu vàng|type=1|hp=100000|dame%=5|tn%=20
+46|Quỷ da tím|type=1|hp=110000|dame%=5|tn%=20
+47|Quỷ già|type=1|hp=120000|dame%=5|tn%=20
+48|Cá sấu|type=1|hp=130000|dame%=5|tn%=20
+49|Dơi da xanh|type=4|hp=140000|dame%=5|tn%=20
+50|Quỷ chim|type=4|hp=180000|dame%=5|tn%=20
+51|Lính đầu trọc|type=1|hp=150000|dame%=5|tn%=20
+52|Lính tai dài|type=1|hp=160000|dame%=5|tn%=20
+53|Lính vũ trụ|type=1|hp=170000|dame%=5|tn%=20
+54|Khỉ lông đen|type=1|hp=300000|dame%=5|tn%=20
+55|Khỉ giáp sắt|type=1|hp=350000|dame%=5|tn%=20
+56|Khỉ lông đỏ|type=1|hp=400000|dame%=5|tn%=20
+57|Khỉ lông vàng|type=1|hp=450000|dame%=5|tn%=20
+58|Xên con cấp 1|type=1|hp=200000|dame%=5|tn%=20
+59|Xên con cấp 2|type=1|hp=250000|dame%=5|tn%=20
+60|Xên con cấp 3|type=1|hp=300000|dame%=5|tn%=20
+61|Xên con cấp  4|type=1|hp=350000|dame%=5|tn%=20
+62|Xên con cấp  5|type=1|hp=400000|dame%=5|tn%=20
+63|Xên con cấp  6|type=1|hp=450000|dame%=5|tn%=20
+64|Xên con cấp  7|type=1|hp=500000|dame%=5|tn%=20
+65|Xên con cấp  8|type=1|hp=550000|dame%=5|tn%=20
+66|Tai tím|type=1|hp=350000|dame%=5|tn%=20
+67|Abo|type=1|hp=400000|dame%=5|tn%=20
+68|Kado|type=1|hp=450000|dame%=5|tn%=20
+69|Da xanh|type=4|hp=500000|dame%=5|tn%=20
+70|Hirudegarn|type=1|hp=40000000|dame%=5|tn%=20
+71|Vua Bạch Tuộc|type=1|hp=1500000|dame%=5|tn%=20
+72|Rôbốt bảo vệ|type=1|hp=1000000|dame%=5|tn%=20
+73|Kawazu|type=1|hp=500|dame%=5|tn%=20
+74|Kinkarn|type=1|hp=550|dame%=5|tn%=20
+75|Arbee|type=4|hp=600|dame%=5|tn%=20
+76|Cỗ máy hủy diệt|type=0|hp=800|dame%=5|tn%=20
+77|Gấu tướng cướp|type=1|hp=50000000|dame%=10|tn%=20
+78|Khỉ lông xanh|type=1|hp=2000000|dame%=5|tn%=20
+79|Taburine Đỏ|type=4|hp=3000000|dame%=5|tn%=20
+80|Cabira|type=1|hp=1|dame%=5|tn%=20
+81|Tobi|type=1|hp=1|dame%=5|tn%=20
+82|Trụ Invis|type=0|hp=1|dame%=5|tn%=20
+83||type=0|hp=0|dame%=5|tn%=20
+84||type=0|hp=0|dame%=5|tn%=20
+85||type=0|hp=0|dame%=5|tn%=20
+86||type=1|hp=0|dame%=5|tn%=20
+87||type=4|hp=0|dame%=5|tn%=20
+88|Quỷ đỏ|type=1|hp=0|dame%=5|tn%=20
+89|Quỷ xanh|type=1|hp=0|dame%=5|tn%=20

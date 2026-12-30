@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "name": "mount_1_0",
+    "nFrame": 3
+  },
+  {
+    "id": 2,
+    "name": "mount_1_1",
+    "nFrame": 3
+  },
+  {
+    "id": 3,
+    "name": "mount_2_0",
+    "nFrame": 3
+  },
+  {
+    "id": 4,
+    "name": "mount_2_1",
+    "nFrame": 3
+  },
+  {
+    "id": 5,
+    "name": "mount_3_0",
+    "nFrame": 4
+  },
+  {
+    "id": 6,
+    "name": "mount_3_1",
+    "nFrame": 4
+  },
+  {
+    "id": 7,
+    "name": "mount_4_0",
+    "nFrame": 2
+  },
+  {
+    "id": 8,
+    "name": "mount_4_1",
+    "nFrame": 2
+  },
+  {
+    "id": 9,
+    "name": "mount_5_0",
+    "nFrame": 3
+  },
+  {
+    "id": 10,
+    "name": "mount_5_1",
+    "nFrame": 3
+  },
+  {
+    "id": 11,
+    "name": "mount_6_0",
+    "nFrame": 3
+  },
+  {
+    "id": 12,
+    "name": "mount_6_1",
+    "nFrame": 3
+  },
+  {
+    "id": 13,
+    "name": "mount_7_0",
+    "nFrame": 4
+  },
+  {
+    "id": 14,
+    "name": "mount_7_1",
+    "nFrame": 4
+  },
+  {
+    "id": 15,
+    "name": "mount_8_0",
+    "nFrame": 3
+  },
+  {
+    "id": 16,
+    "name": "mount_8_1",
+    "nFrame": 3
+  },
+  {
+    "id": 17,
+    "name": "mount_9_0",
+    "nFrame": 4
+  },
+  {
+    "id": 18,
+    "name": "mount_9_1",
+    "nFrame": 4
+  },
+  {
+    "id": 19,
+    "name": "mount_10_0",
+    "nFrame": 3
+  },
+  {
+    "id": 20,
+    "name": "mount_10_1",
+    "nFrame": 3
+  },
+  {
+    "id": 21,
+    "name": "aura_0_0",
+    "nFrame": 4
+  },
+  {
+    "id": 22,
+    "name": "aura_0_1",
+    "nFrame": 4
+  },
+  {
+    "id": 23,
+    "name": "set_eff_4_0",
+    "nFrame": 6
+  },
+  {
+    "id": 24,
+    "name": "set_eff_4_1",
+    "nFrame": 6
+  },
+  {
+    "id": 25,
+    "name": "set_eff_5_0",
+    "nFrame": 6
+  },
+  {
+    "id": 26,
+    "name": "set_eff_5_1",
+    "nFrame": 6
+  },
+  {
+    "id": 27,
+    "name": "set_eff_6_0",
+    "nFrame": 6
+  },
+  {
+    "id": 28,
+    "name": "set_eff_6_1",
+    "nFrame": 6
+  },
+  {
+    "id": 29,
+    "name": "set_eff_7_0",
+    "nFrame": 6
+  },
+  {
+    "id": 30,
+    "name": "set_eff_7_1",
+    "nFrame": 6
+  },
+  {
+    "id": 31,
+    "name": "set_eff_8_0",
+    "nFrame": 6
+  },
+  {
+    "id": 32,
+    "name": "set_eff_8_1",
+    "nFrame": 6
+  },
+  {
+    "id": 33,
+    "name": "aura_1_0",
+    "nFrame": 4
+  },
+  {
+    "id": 34,
+    "name": "aura_2_0",
+    "nFrame": 4
+  },
+  {
+    "id": 35,
+    "name": "aura_2_1",
+    "nFrame": 4
+  },
+  {
+    "id": 36,
+    "name": "mount_13_0",
+    "nFrame": 4
+  },
+  {
+    "id": 37,
+    "name": "mount_13_1",
+    "nFrame": 4
+  },
+  {
+    "id": 38,
+    "name": "mount_15_0",
+    "nFrame": 4
+  },
+  {
+    "id": 39,
+    "name": "mount_15_1",
+    "nFrame": 4
+  },
+  {
+    "id": 40,
+    "name": "mount_16_0",
+    "nFrame": 8
+  },
+  {
+    "id": 44,
+    "name": "mount_16_1",
+    "nFrame": 8
+  },
+  {
+    "id": 45,
+    "name": "aura_3_0",
+    "nFrame": 4
+  },
+  {
+    "id": 46,
+    "name": "aura_4_0",
+    "nFrame": 4
+  },
+  {
+    "id": 47,
+    "name": "aura_5_0",
+    "nFrame": 4
+  },
+  {
+    "id": 48,
+    "name": "aura_6_0",
+    "nFrame": 4
+  },
+  {
+    "id": 49,
+    "name": "aura_7_0",
+    "nFrame": 4
+  },
+  {
+    "id": 50,
+    "name": "aura_8_0",
+    "nFrame": 4
+  },
+  {
+    "id": 51,
+    "name": "aura_9_0",
+    "nFrame": 4
+  },
+  {
+    "id": 52,
+    "name": "aura_10_0",
+    "nFrame": 4
+  },
+  {
+    "id": 53,
+    "name": "aura_11_0",
+    "nFrame": 4
+  },
+  {
+    "id": 54,
+    "name": "aura_12_0",
+    "nFrame": 4
+  },
+  {
+    "id": 55,
+    "name": "aura_13_0",
+    "nFrame": 4
+  },
+  {
+    "id": 57,
+    "name": "aura_15_0",
+    "nFrame": 4
+  },
+  {
+    "id": 58,
+    "name": "aura_16_0",
+    "nFrame": 4
+  },
+  {
+    "id": 59,
+    "name": "aura_17_0",
+    "nFrame": 4
+  },
+  {
+    "id": 60,
+    "name": "aura_18_0",
+    "nFrame": 4
+  },
+  {
+    "id": 61,
+    "name": "aura_19_0",
+    "nFrame": 4
+  },
+  {
+    "id": 62,
+    "name": "aura_20_0",
+    "nFrame": 4
+  },
+  {
+    "id": 63,
+    "name": "aura_21_0",
+    "nFrame": 4
+  },
+  {
+    "id": 64,
+    "name": "aura_22_0",
+    "nFrame": 4
+  },
+  {
+    "id": 65,
+    "name": "aura_23_0",
+    "nFrame": 4
+  },
+  {
+    "id": 66,
+    "name": "aura_24_0",
+    "nFrame": 4
+  },
+  {
+    "id": 67,
+    "name": "aura_25_0",
+    "nFrame": 4
+  },
+  {
+    "id": 68,
+    "name": "aura_26_0",
+    "nFrame": 4
+  },
+  {
+    "id": 69,
+    "name": "aura_27_0",
+    "nFrame": 4
+  },
+  {
+    "id": 70,
+    "name": "aura_2_3",
+    "nFrame": 4
+  },
+  {
+    "id": 71,
+    "name": "aura_6_1",
+    "nFrame": 4
+  },
+  {
+    "id": 72,
+    "name": "aura_7_1",
+    "nFrame": 4
+  },
+  {
+    "id": 73,
+    "name": "aura_8_1",
+    "nFrame": 4
+  },
+  {
+    "id": 74,
+    "name": "aura_11_1",
+    "nFrame": 4
+  },
+  {
+    "id": 75,
+    "name": "aura_11_2",
+    "nFrame": 4
+  },
+  {
+    "id": 76,
+    "name": "aura_12_1",
+    "nFrame": 4
+  },
+  {
+    "id": 77,
+    "name": "aura_20_1",
+    "nFrame": 4
+  },
+  {
+    "id": 78,
+    "name": "aura_21_1",
+    "nFrame": 4
+  },
+  {
+    "id": 79,
+    "name": "aura_22_1",
+    "nFrame": 4
+  },
+  {
+    "id": 80,
+    "name": "aura_23_1",
+    "nFrame": 4
+  },
+  {
+    "id": 81,
+    "name": "aura_24_1",
+    "nFrame": 4
+  },
+  {
+    "id": 82,
+    "name": "aura_25_1",
+    "nFrame": 4
+  },
+  {
+    "id": 83,
+    "name": "aura_26_1",
+    "nFrame": 4
+  },
+  {
+    "id": 84,
+    "name": "aura_27_1",
+    "nFrame": 4
+  },
+  {
+    "id": 86,
+    "name": "mount_22_1",
+    "nFrame": 8
+  },
+  {
+    "id": 87,
+    "name": "mount_23_0",
+    "nFrame": 8
+  },
+  {
+    "id": 88,
+    "name": "mount_23_1",
+    "nFrame": 8
+  },
+  {
+    "id": 90,
+    "name": "mount_24_1",
+    "nFrame": 8
+  },
+  {
+    "id": 91,
+    "name": "mount_25_0",
+    "nFrame": 4
+  },
+  {
+    "id": 92,
+    "name": "mount_25_1",
+    "nFrame": 4
+  },
+  {
+    "id": 93,
+    "name": "mount_26_0",
+    "nFrame": 4
+  },
+  {
+    "id": 94,
+    "name": "mount_26_1",
+    "nFrame": 4
+  },
+  {
+    "id": 95,
+    "name": "mount_27_0",
+    "nFrame": 4
+  },
+  {
+    "id": 96,
+    "name": "mount_27_1",
+    "nFrame": 4
+  },
+  {
+    "id": 97,
+    "name": "mount_28_0",
+    "nFrame": 8
+  },
+  {
+    "id": 98,
+    "name": "mount_28_1",
+    "nFrame": 8
+  },
+  {
+    "id": 99,
+    "name": "mount_29_0",
+    "nFrame": 8
+  },
+  {
+    "id": 100,
+    "name": "mount_29_1",
+    "nFrame": 8
+  },
+  {
+    "id": 101,
+    "name": "aura_56_0",
+    "nFrame": 4
+  },
+  {
+    "id": 102,
+    "name": "aura_56_1",
+    "nFrame": 4
+  },
+  {
+    "id": 103,
+    "name": "mount_18_0",
+    "nFrame": 4
+  },
+  {
+    "id": 104,
+    "name": "mount_18_1",
+    "nFrame": 4
+  },
+  {
+    "id": 105,
+    "name": "mount_19_0",
+    "nFrame": 4
+  },
+  {
+    "id": 106,
+    "name": "mount_19_1",
+    "nFrame": 4
+  },
+  {
+    "id": 107,
+    "name": "mount_31_0",
+    "nFrame": 4
+  },
+  {
+    "id": 108,
+    "name": "mount_31_1",
+    "nFrame": 4
+  },
+  {
+    "id": 109,
+    "name": "mount_32_0",
+    "nFrame": 8
+  },
+  {
+    "id": 110,
+    "name": "mount_32_1",
+    "nFrame": 8
+  },
+  {
+    "id": 111,
+    "name": "mount_54_0",
+    "nFrame": 6
+  },
+  {
+    "id": 112,
+    "name": "mount_54_1",
+    "nFrame": 6
+  },
+  {
+    "id": 113,
+    "name": "mount_55_0",
+    "nFrame": 6
+  },
+  {
+    "id": 114,
+    "name": "mount_55_1",
+    "nFrame": 6
+  }
+]
