@@ -16,7 +16,7 @@ REQUIRED_FILES = (
     "build.xml", "manifest.mf", "Hendy.sql", "README.md",
     "nbproject/project.properties", "src/com/girlkun/server/ServerManager.java",
     "test/RepositoryIntegrityTestRunner.java",
-    "data/girlkun/girlkun.properties", "data/config/server.properties",
+    "data/girlkun/girlkun.properties", "data/config/girlkundb.properties.example",\n    "scripts/setup-db-config.ps1", "scripts/extract-game-assets.ps1",\n    "GAMEPLAYOPEN-INTEGRATION.md", "test/DatabaseSmokeTest.java",
 )
 REQUIRED_LIBRARIES = (
     "GirlkunNetwork.jar", "girlkundb-1.0.0.jar", "apache-commons-lang.jar",
