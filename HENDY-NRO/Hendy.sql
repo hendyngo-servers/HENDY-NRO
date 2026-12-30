@@ -40244,3 +40244,13 @@ COMMIT;
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
 /*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+
+
+-- HENDY-NRO compatibility function required by legacy leaderboard queries.
+-- split_str(value, separator, position) returns the requested 1-based field.
+DROP FUNCTION IF EXISTS split_str;
+CREATE FUNCTION split_str(input_value TEXT, separator_value VARCHAR(16), field_position INT)
+RETURNS TEXT
+DETERMINISTIC
+NO SQL
+RETURN SUBSTRING_INDEX(SUBSTRING_INDEX(input_value, separator_value, field_position), separator_value, -1);

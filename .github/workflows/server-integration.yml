@@ -1,0 +1,83 @@
+name: HENDY-NRO server and MySQL staging validation
+
+on:
+  push:
+    branches:
+      - 'feature/bootable-server-mysql-gameplay'
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-db:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ROOT_PASSWORD: root
+          MARIADB_DATABASE: hendy
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - name: Install Ant and MariaDB client
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ant mariadb-client
+      - name: Compile all Java sources with Maven
+        working-directory: HENDY-NRO
+        run: mvn -B -ntp clean package -DskipTests
+      - name: Build NetBeans Ant distribution
+        working-directory: HENDY-NRO
+        run: ant clean jar
+      - name: Run repository integrity tests
+        working-directory: HENDY-NRO
+        run: ant test
+      - name: Import HENDY schema into disposable MariaDB
+        run: |
+          mariadb --host=127.0.0.1 --port=3306 --user=root --password=root hendy < HENDY-NRO/Hendy.sql
+      - name: Verify real JDBC connection and required game schema
+        working-directory: HENDY-NRO
+        env:
+          HENDY_DB_URL: jdbc:mysql://127.0.0.1:3306/hendy?useSSL=false&serverTimezone=UTC&characterEncoding=utf8mb4
+          HENDY_DB_USER: root
+          HENDY_DB_PASSWORD: root
+        run: ant db-preflight
+      - name: Report original binary map asset availability
+        working-directory: HENDY-NRO
+        shell: bash
+        run: |
+          if ant asset-preflight; then
+            echo 'Original binary map resources are present.' >> "$GITHUB_STEP_SUMMARY"
+          else
+            {
+              echo '### Gameplay asset gate remains blocked'
+              echo 'The repository is missing original binary map resources (tile_set_info and per-map tile_map_data).'
+              echo 'Do not fabricate tile/collision files. Restore the matching original HENDY game-data archive before gameplay acceptance.'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload compiled staging server distribution
+        uses: actions/upload-artifact@v4
+        with:
+          name: HENDY-NRO-server-staging-build
+          path: |
+            HENDY-NRO/dist/HENDY-NRO.jar
+            HENDY-NRO/dist/lib/**
+          if-no-files-found: error
+          retention-days: 14

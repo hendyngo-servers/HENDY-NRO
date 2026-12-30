@@ -1,63 +1,45 @@
-# NROHENDY 1.0.2 — Java MMORPG server
+# HENDY-NRO — Java MMORPG server
 
-HENDY-NRO/Girlkun-derived server renamed at the application/build identity level to **NROHENDY**. Existing Java package names `com.girlkun.*` and entry point `com.girlkun.server.ServerManager` are retained so internal references are not broken.
+HENDY-NRO is the Java game-server repository. It is not the player-facing Unity/PC/Android/iOS client.
 
-## Build in NetBeans / Ant
+## Build and test
 
-Requirements: full JDK 17 or 21, Apache Ant 1.10+.
+Requirements: JDK 17, Maven 3.9+, Apache Ant 1.10+, and MySQL 8/MariaDB 10.6+ for database integration tests.
 
 ```powershell
+mvn -B -ntp clean package
 ant clean jar
 ant test
 ```
 
-The prepared build package includes eight user-supplied libraries under `lib/`. The public Git branch carries dependency metadata, but binary libraries are held out until redistribution rights are confirmed. See `lib/DEPENDENCIES.md`.
+Maven resolves pinned public dependencies from Maven Central. The retained `legacy/Arriety_HENDY.jar` provides the compatibility runtime used by the original Girlkun source. The CI workflow compiles the full source tree and imports `Hendy.sql` into a disposable MariaDB service to verify JDBC connectivity, the 22 critical schema tables, and the `split_str` function.
 
-Build validation on OpenJDK 21.0.12 / Ant 1.10.15:
-- 367 active Java source files compiled (12 stale event/map files are excluded and preserved under `optional-source`).
-- `dist/NROHENDY.jar` produced successfully.
-- `ant test`: 740 offline integrity checks passed.
-- `ant compile-db-test`: optional MySQL smoke-test class compiled.
+## Configure and start
 
-## Configure MySQL staging
+See [docs/STAGING-SETUP.md](docs/STAGING-SETUP.md). Use the launch scripts so the database password is injected into a temporary copy of the data directory, not committed to Git.
 
-The `girlkundb-1.0.0.jar` reads `data/config/girlkundb.properties`; it does not use the old `database.*` keys in `girlkun.properties` or the separate `db.*` sample. Create a local credential file using hidden password input:
-
+Windows:
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\setup-db-config.ps1
-ant db-test
+$env:HENDY_DB_USER = "root"
+$env:HENDY_DB_PASSWORD = "<staging-password>"
+.\scripts\run-server.ps1
 ```
 
-`ant db-test` runs `SELECT 1` through the bundled GirlkunDB pool. It was not run against a live database during this build because no staging credentials/server were supplied. Do not use production credentials.
-
-`Hendy.sql` is a 51-table development schema/seed snapshot for `hendy`, not a production migration. Back up before importing. The legacy game authentication still compares the provided password directly to the database value; coordinate password-hash migration across website/register/admin/game login before any public launch.
-
-## Restore map and image resources
-
-The package retains three original archives under `data/girlkun/recovered-archives/`. With 7-Zip installed, run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\scripts\extract-game-assets.ps1
+Linux/macOS:
+```bash
+export HENDY_DB_USER=root HENDY_DB_PASSWORD='<staging-password>'
+./scripts/run-server.sh
 ```
 
-The supplied `map1.rar` has 161 tile-map binary files while the current manifest names 187 map IDs. 27 IDs remain missing, listed in `GAMEPLAYOPEN-INTEGRATION.md`. No fake map data is generated. The server's all-map startup and transitions still need runtime tests after the correct remaining files are recovered.
+## Important remaining game-data gate
 
-## Start
+The repository currently has map JSON manifests but is missing the original binary `tile_set_info` and per-map `tile_map_data` files. The server now reports these missing resources clearly and refuses to initialize an invalid world. Restore the matching original HENDY/Girlkun game-data package before expecting the game world to load.
 
-After adding local MySQL config and restoring the required map data:
+A successful Java compile or MySQL preflight is not proof of gameplay. Final acceptance still requires a compatible client to log in, select a character, enter World, move, fight, receive EXP/drop, and pass save/restart tests.
 
-```powershell
-.\run.ps1 -Rebuild
-```
+## Safety
 
-Or double-click `run.bat`. `.un.ps1 -RunTests` runs offline tests; `.un.ps1 -TestDatabase` tests a reachable staging database.
-
-## Scope and limits
-
-Verified: Java compile and JAR packaging, offline integrity tests and compilation of the optional DB smoke test.
-
-Not verified: actual server boot through all initialization, successful MySQL connection/login, player login, character selection, TCP client handshake, map entry, combat/EXP/drop, inventory save/recovery or production operation.
-
-The supplied `gameplayopen.zip` has a 2022 MEDUSA/Girlkun Git history with 216 old Java source files. Most duplicate fully qualified classes already in the newer HENDY source, so importing all of them would create class conflicts. The original Unity/C# client project was not found in the supplied archive. Read `GAMEPLAYOPEN-INTEGRATION.md` for the source comparison and map coverage.
-
-Do not merge or deploy this work until the staging integration gates pass.
+- `Hendy.sql` is an empty-account staging bootstrap with static game templates, not a production migration.
+- Normal startup no longer resets all account login timestamps or deletes transaction history. Those legacy operations require explicit environment opt-in.
+- Database passwords are not stored in the tracked configuration.
+- Do not merge this work to `main` or deploy production until the complete asset pack, staging DB, client handshake, and gameplay tests pass.

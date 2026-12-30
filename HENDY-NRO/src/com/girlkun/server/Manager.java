@@ -277,9 +277,21 @@ public class Manager {
 
     private void initMap() {
         int[][] tileTyleTop = readTileIndexTileType(ConstMap.TILE_TOP);
+        if (MAP_TEMPLATES == null || MAP_TEMPLATES.length == 0) {
+            throw new IllegalStateException("Database map_template is empty; no game maps can be initialized.");
+        }
         for (MapTemplate mapTemp : MAP_TEMPLATES) {
-            int[][] tileMap = readTileMap(mapTemp.id);
+            if (mapTemp.tileId <= 0 || mapTemp.tileId > tileTyleTop.length) {
+                throw new IllegalStateException("Map " + mapTemp.id + " (" + mapTemp.name
+                        + ") references invalid tileId " + mapTemp.tileId
+                        + " in data/girlkun/map/tile_set_info.");
+            }
             int[] tileTop = tileTyleTop[mapTemp.tileId - 1];
+            if (tileTop == null) {
+                throw new IllegalStateException("Map " + mapTemp.id + " has no TILE_TOP entries "
+                        + "for tileId " + mapTemp.tileId + ".");
+            }
+            int[][] tileMap = readTileMap(mapTemp.id);
             com.girlkun.models.map.Map map = new com.girlkun.models.map.Map(mapTemp.id,
                     mapTemp.name, mapTemp.planetId, mapTemp.tileId, mapTemp.bgId,
                     mapTemp.bgType, mapTemp.type, tileMap, tileTop,
@@ -293,16 +305,12 @@ public class Manager {
 
         Referee r = new Referee();
         r.initReferee();
-
         Referee1 r1 = new Referee1();
         r1.initReferee1();
-
         TestDame r2 = new TestDame();
         r2.initTestDame();
-
         MedusaNPC medusaNPC = new MedusaNPC();
         medusaNPC.initMedusaNPC();
-
         Logger.success("Init map thành công!\n");
     }
 
@@ -1366,11 +1374,17 @@ public class Manager {
      * @return [tileMapId][tileType]
      */
     private int[][] readTileIndexTileType(int tileTypeFocus) {
-        int[][] tileIndexTileType = null;
-        try {
-            DataInputStream dis = new DataInputStream(new FileInputStream("data/girlkun/map/tile_set_info"));
+        File file = new File("data/girlkun/map/tile_set_info");
+        if (!file.isFile()) {
+            throw new IllegalStateException("Missing required binary map resource: "
+                    + file.getPath() + ". Restore the original HENDY game-data package.");
+        }
+        try (DataInputStream dis = new DataInputStream(new FileInputStream(file))) {
             int numTileMap = dis.readByte();
-            tileIndexTileType = new int[numTileMap][];
+            if (numTileMap <= 0) {
+                throw new IllegalStateException("Invalid tile_set_info: no tile maps declared.");
+            }
+            int[][] tileIndexTileType = new int[numTileMap][];
             for (int i = 0; i < numTileMap; i++) {
                 int numTileOfMap = dis.readByte();
                 for (int j = 0; j < numTileOfMap; j++) {
@@ -1387,32 +1401,35 @@ public class Manager {
                     }
                 }
             }
-        } catch (Exception e) {
-            Logger.logException(MapService.class, e);
+            return tileIndexTileType;
+        } catch (IOException ex) {
+            throw new IllegalStateException("Cannot read required binary map resource "
+                    + file.getPath(), ex);
         }
-        return tileIndexTileType;
     }
 
-    /**
-     * @param mapId mapId
-     * @return tile map for paint
-     */
     private int[][] readTileMap(int mapId) {
-        int[][] tileMap = null;
-        try {
-            DataInputStream dis = new DataInputStream(new FileInputStream("data/girlkun/map/tile_map_data/" + mapId));
+        File file = new File("data/girlkun/map/tile_map_data/" + mapId);
+        if (!file.isFile()) {
+            throw new IllegalStateException("Missing binary tile map for map id " + mapId
+                    + ": " + file.getPath() + ". Restore the original HENDY game-data package.");
+        }
+        try (DataInputStream dis = new DataInputStream(new FileInputStream(file))) {
             int w = dis.readByte();
             int h = dis.readByte();
-            tileMap = new int[h][w];
+            if (w <= 0 || h <= 0) {
+                throw new IllegalStateException("Invalid tile map dimensions for map id " + mapId);
+            }
+            int[][] tileMap = new int[h][w];
             for (int i = 0; i < tileMap.length; i++) {
                 for (int j = 0; j < tileMap[i].length; j++) {
                     tileMap[i][j] = dis.readByte();
                 }
             }
-            dis.close();
-        } catch (Exception e) {
+            return tileMap;
+        } catch (IOException ex) {
+            throw new IllegalStateException("Cannot read binary tile map for map id " + mapId, ex);
         }
-        return tileMap;
     }
 
     //service*******************************************************************

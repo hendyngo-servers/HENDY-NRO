@@ -87,7 +87,11 @@ public final class RepositoryIntegrityTestRunner {
         for (String table : privateTables)
             require(!lowerSql.contains("insert into `" + table + "`"),
                     "Public SQL contains a private/dynamic seed for table " + table);
-        checks += 2;
+        require(lowerSql.contains("create function split_str"),
+                "Hendy.sql must define split_str used by leaderboard queries");
+        require(lowerSql.contains("create table `clan_sv1`"),
+                "Hendy.sql must define the configured server clan table clan_sv1");
+        checks += 4;
     }
 
     private static void verifyJdkMetadata(Path file) throws IOException {
