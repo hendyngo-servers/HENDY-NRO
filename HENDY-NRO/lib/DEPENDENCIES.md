@@ -1,24 +1,28 @@
-# External Java libraries
+# HENDY-NRO runtime dependencies
 
-The current source snapshot does not include the dependency binaries below. The exact filenames are referenced by `nbproject/project.properties`. Place authorized copies in this directory before running `ant jar`.
+## Compatibility runtime
 
-| Required file | Role / source evidence |
-|---|---|
-| `GirlkunNetwork.jar` | Original Girlkun network/session/message interfaces imported by the server source |
-| `girlkundb-1.0.0.jar` | Original Girlkun database/result-set layer imported by the server source |
-| `apache-commons-lang.jar` | Apache Commons Lang dependency declared by the NetBeans project |
-| `json_simple-1.1.jar` | JSON.simple dependency declared by the NetBeans project and used by the Java source |
-| `lombok.jar` | Lombok annotation processor declared by the NetBeans project |
-| `okhttp-3.0.0.jar` | OkHttp dependency declared by the NetBeans project |
-| `okio-1.6.0.jar` | Okio dependency declared by the NetBeans project |
+`legacy/Arriety_HENDY.jar` is the retained, audited legacy binary. The Maven build places it on the compile/runtime classpath to preserve the original Girlkun compatibility layer. Do not rename it to `GirlkunNetwork.jar` or `girlkundb-1.0.0.jar`; it is a legacy server JAR, not a byte-for-byte copy of either missing original library.
 
-The repository does not contain these seven `lib/` JARs. The only tracked JAR is `legacy/Arriety_HENDY.jar`, which has now been inspected as a ZIP/JAR archive:
+The current build must compile the complete `src/` tree against this JAR. CI is the authority for whether the JAR actually contains every referenced Girlkun network/database class. If compilation reports missing `com.girlkun.network.*`, `com.girlkun.database.*`, or `com.girlkun.result.*` classes, restore the exact authorized original GirlkunNetwork and GirlkunDB JARs from the original project archive. Do not substitute unrelated libraries or guessed binaries.
 
-- File size: 3,172,607 bytes; 553 archive entries, including 473 `.class` files.
-- All inspected class files have major version 61 (Java 17 bytecode). The manifest says it was created by BellSoft JDK `21.0.13.1+5-LTS`; the build JDK is not the same thing as the class-file target.
-- Its manifest `Class-Path` names the same seven external JARs listed above. They are referenced, not embedded; the archive is not a self-contained/fat JAR.
-- Compiled classes reference `com.girlkun.network.*`, `org.apache.commons.lang.*` (Commons Lang 2 namespace), and `org.json.simple.*`. The exact binary versions and licenses still need verification against the original project files.
+## Public Maven Central dependencies
 
-Do not rename this compiled server JAR to one of the dependency filenames. Keep `GirlkunNetwork.jar` and `girlkundb-1.0.0.jar` from the original project or another authorized source; do not replace these custom libraries with guessed alternatives. Although OkHttp/Okio are declared in the manifest, retain them until a full source build proves they are unused.
+Pinned in `pom.xml` and resolved into `target/dependency/`:
 
-For public or production distribution, verify the exact artifact versions, source, license, and integrity hashes before adding binaries. Keep proprietary Girlkun libraries from the original project owner or another authorized source. Never commit production credentials or private signing material.
+| Artifact | Version | Purpose |
+|---|---:|---|
+| Apache Commons Lang | 2.6 | Legacy `org.apache.commons.lang` API |
+| JSON.simple | 1.1.1 | JSON data parsing and serialization |
+| OkHttp | 3.0.0 | HTTP helper API retained by the original project |
+| Okio | 1.6.0 | OkHttp I/O dependency |
+| MySQL Connector/J | 8.0.33 | MySQL JDBC driver |
+| Lombok | 1.18.32 | Compile-time annotations and generated accessors |
+
+Run `mvn -B -ntp clean package` to resolve and compile. The NetBeans Ant build runs Maven's dependency-copy goal before compilation. Do not manually download arbitrary JARs from untrusted mirrors.
+
+## Runtime data
+
+The server's legacy database layer reads `data/girlkun/girlkun.properties`. The supplied value for `database.pass` is a placeholder. Use `scripts/run-server.ps1` or `scripts/run-server.sh`; they prepare a temporary copy of the data folder and inject `HENDY_DB_PASSWORD` there, leaving the tracked configuration unchanged.
+
+The MySQL JDBC driver is included in the generated runtime dependency folder. The proprietary Girlkun DB adapter is still required through the retained legacy JAR or the exact authorized original library.
