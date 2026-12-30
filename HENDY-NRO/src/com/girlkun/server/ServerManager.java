@@ -39,7 +39,7 @@ public class ServerManager {
 
     public static final Map CLIENTS = new HashMap();
 
-    public static String NAME = "Girlkun75";
+    public static String NAME = "HENDY-NRO";
     public static int PORT = 14445;
 
     private static ServerManager instance;
