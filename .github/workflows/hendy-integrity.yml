@@ -19,9 +19,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
@@ -42,7 +42,7 @@ jobs:
             {
               echo '### Server build not run'
               echo 'Resource validation passed, but the full Java server build remains blocked by missing original dependencies:'
-              for file in "${missing[@]}"; do echo "- `$file`"; done
+              for file in "${missing[@]}"; do echo "- $file"; done
             } >> "$GITHUB_STEP_SUMMARY"
           else
             (cd HENDY-NRO && ant clean jar)
