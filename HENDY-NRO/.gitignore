@@ -5,22 +5,19 @@
 /log/
 /.vs/
 *.class
-
-# Logs & temporary files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
-
 # Local IDE overrides
 nbproject/private/
 .idea/workspace.xml
 .idea/tasks.xml
 .idea/usage.statistics.xml
-
-# Environment / local database secrets
+# Environment and credentials
 .env
 config/local.properties
-
+data/config/girlkundb.properties
 # OS files
 .DS_Store
 Thumbs.db
