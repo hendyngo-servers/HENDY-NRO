@@ -1,14 +1,13 @@
-# Compiled output
-build/classes/
-build/empty/
-build/generated-sources/
-out/production/
-dist/*.jar
+# Generated Java / IDE output
+/build/
+/dist/
+/out/
+/log/
+/.vs/
 *.class
 
 # Logs & temporary files
-log/*.log
-log/*.txt
+*.log
 *.tmp
 *.swp
 
