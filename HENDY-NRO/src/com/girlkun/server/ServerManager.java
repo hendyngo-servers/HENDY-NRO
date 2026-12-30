@@ -217,39 +217,6 @@ public class ServerManager {
         }
     }
 
-    /* Legacy socket implementation retained below for source-history context. */
-    private void activeServerSocketLegacy() {
-        if (true) {
-            try {
-                this.act();
-            } catch (Exception e) {
-            }
-            return;
-        }
-//        try {
-//            Logger.log(Logger.PURPLE, "Start server......... Current thread: " + Thread.activeCount() + "\n");
-//            listenSocket = new ServerSocket(PORT);
-//            while (isRunning) {
-//                try {
-//                    Socket sc = listenSocket.accept();
-//                    String ip = (((InetSocketAddress) sc.getRemoteSocketAddress()).getAddress()).toString().replace("/", "");
-//                    if (canConnectWithIp(ip)) {
-//                        Session session = new Session(sc, ip);
-//                        session.ipAddress = ip;
-//                    } else {
-//                        sc.close();
-//                    }
-//                } catch (Exception e) {
-////                        Logger.logException(ServerManager.class, e);
-//                }
-//            }
-//            listenSocket.close();
-//        } catch (Exception e) {
-//            Logger.logException(ServerManager.class, e, "Lỗi mở port");
-//            System.exit(0);
-//        }
-    }
-
     private boolean canConnectWithIp(String ipAddress) {
         Object o = CLIENTS.get(ipAddress);
         if (o == null) {
