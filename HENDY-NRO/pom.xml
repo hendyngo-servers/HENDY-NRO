@@ -91,7 +91,7 @@
             <goals><goal>copy-dependencies</goal></goals>
             <configuration>
               <includeScope>runtime</includeScope>
-              <outputDirectory>${project.basedir}/lib/third-party</outputDirectory>
+              <outputDirectory>${project.build.directory}/dependency</outputDirectory>
               <excludeArtifactIds>arriety-hendy-runtime</excludeArtifactIds>
             </configuration>
           </execution>
