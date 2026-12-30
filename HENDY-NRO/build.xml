@@ -80,9 +80,7 @@
         <javac srcdir="${test.dir}" destdir="${test.classes.dir}"
                source="17" target="17" encoding="UTF-8"
                includeantruntime="false" debug="true"
-               classpathref="project.classpath">
-            <classpath><pathelement location="${classes.dir}"/></classpath>
-        </javac>
+               classpathref="project.classpath"/>
     </target>
 
     <target name="jar" depends="compile" description="Build runnable HENDY-NRO JAR and runtime library directory">
