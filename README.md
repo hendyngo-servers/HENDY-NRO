@@ -18,6 +18,12 @@ The Java project is under `HENDY-NRO/`. The available PNG files are stored direc
 - The MySQL/MariaDB dump is `HENDY-NRO/Hendy.sql`, targets database `hendy`, defines 51 tables and retains static game-template seed data.
 - NetBeans/Ant bytecode target is Java 17; JDK 17+ is the intended build baseline, not a claim that every JDK/IDE release has been tested.
 
+## Public-history security gate
+
+Although the current `Hendy.sql` snapshot has been sanitized, earlier commits reachable from the public `main` history contain account/player/payment/admin rows and legacy helper-bot connection credentials. Updating the current files does **not** remove those old blobs from Git history. Treat every credential, password, token, and bank/payment value present in those historical commits as exposed: rotate/revoke them before any public deployment.
+
+The repository is not safe to advertise as a clean public-source release until its history has been rewritten from a sanitized tree (or a new clean public repository has been created), then all old public references/caches/forks have been reviewed. This is a history-changing operation and should be coordinated with every collaborator; it has not been force-pushed in this update.
+
 ## Important incomplete items
 
 This is **not yet a verified complete public release**. The original Girlkun network/database JAR dependencies are absent from `HENDY-NRO/lib/`; the full original icon pack and zoom levels beyond x1 are not confirmed; the original `data/girlkun/map/tile_set_info` and binary map/image resources are missing; and no Unity/C# client project is present. The legacy Java authentication flow still compares passwords directly and needs a coordinated account/database migration before public operation.

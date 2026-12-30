@@ -8,6 +8,12 @@ The `account` and `player` tables are created empty. No default user/admin, pass
 
 This file is a development bootstrap schema plus static game data; it is not a backup, repeatable migration or production merge script. Import it only into a new development database. For a production change, back up and verify the active HENDY database, compare every table/column/index/constraint, and preserve existing account, character, inventory, wallet and transaction rows.
 
+## Public-history security gate
+
+Although the current `Hendy.sql` snapshot has been sanitized, earlier commits reachable from the public `main` history contain account/player/payment/admin rows and legacy helper-bot connection credentials. Updating the current files does **not** remove those old blobs from Git history. Treat every credential, password, token, and bank/payment value present in those historical commits as exposed: rotate/revoke them before any public deployment.
+
+The repository is not safe to advertise as a clean public-source release until its history has been rewritten from a sanitized tree (or a new clean public repository has been created), then all old public references/caches/forks have been reviewed. This is a history-changing operation and should be coordinated with every collaborator; it has not been force-pushed in this update.
+
 ## Missing leaderboard function
 
 The Java source in `com.girlkun.server.Manager` calls `SPLIT_STR(...)` in leaderboard SQL. The current `Hendy.sql` dump does not define that function. Before enabling those leaderboard queries:

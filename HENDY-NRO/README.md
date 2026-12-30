@@ -52,6 +52,12 @@ The PNGs in `public/assets/aistudio/` are copied by numeric ID into `data/girlku
 
 This is **not yet proof that the full original client icon pack is present**. The x2, x3 and x4 icon directories and additional original icon IDs have not been recovered or verified. Do not distribute this as a complete client asset pack until those missing original resources are recovered and checked.
 
+## Public-history security gate
+
+Although the current `Hendy.sql` snapshot has been sanitized, earlier commits reachable from the public `main` history contain account/player/payment/admin rows and legacy helper-bot connection credentials. Updating the current files does **not** remove those old blobs from Git history. Treat every credential, password, token, and bank/payment value present in those historical commits as exposed: rotate/revoke them before any public deployment.
+
+The repository is not safe to advertise as a clean public-source release until its history has been rewritten from a sanitized tree (or a new clean public repository has been created), then all old public references/caches/forks have been reviewed. This is a history-changing operation and should be coordinated with every collaborator; it has not been force-pushed in this update.
+
 ## Database setup and safety
 
 The SQL snapshot creates 51 tables and contains seed inserts. It has no `DROP TABLE` statements, but it is a schema/data snapshot, not a repeatable migration or a safe production merge. Test it against a new development database first. Back up the existing HENDY database and verify the backup before any production import. The dump targets a database named `hendy`.
